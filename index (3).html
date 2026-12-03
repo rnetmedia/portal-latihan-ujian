@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Latihan Ujian Kelas 1–6 - SD IT Ar Raihan Bantul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #4F46E5;
+    --primary-dark: #3730A3;
+    --secondary: #FF6B6B;
+    --accent: #F59E0B;
+    --success: #22C55E;
+    --success-dark: #15803D;
+    --danger: #EF4444;
+    --card: #FFFFFF;
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #E2E8F0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Nunito', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(160deg, #E0F2FE 0%, #F0FDF4 48%, #FEF3C7 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-fun {
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 18px 16px 32px;
+    flex: 1;
+    position: relative;
+    z-index: 2;
+  }
+
+  #confetti-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* Hero Banner */
+  .hero {
+    background: linear-gradient(135deg, #6366F1 0%, #3B82F6 50%, #06B6D4 100%);
+    color: #FFFFFF;
+    border-radius: 28px;
+    padding: 28px 22px 24px;
+    text-align: center;
+    box-shadow: 0 14px 30px rgba(59, 130, 246, 0.28), inset 0 -5px 0 rgba(0, 0, 0, 0.12);
+    margin-bottom: 22px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before, .hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    pointer-events: none;
+  }
+  .hero::before { width: 170px; height: 170px; top: -55px; left: -40px; }
+  .hero::after { width: 210px; height: 210px; bottom: -75px; right: -45px; }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.22);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    padding: 5px 16px;
+    border-radius: 999px;
+    font-size: 0.86rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    text-shadow: 0 3px 0 rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 1;
+  }
+  .hero p {
+    font-size: 1rem;
+    opacity: 0.96;
+    max-width: 680px;
+    margin: 0 auto;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+  }
+  .sound-btn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 800;
+    cursor: pointer;
+    z-index: 2;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .sound-btn:hover { background: rgba(255, 255, 255, 0.38); transform: scale(1.04); }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    border: 2px solid #FFFFFF;
+    margin-bottom: 20px;
+  }
+
+  .student-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .field label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .field input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2.5px solid #CBD5E1;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-family: inherit;
+    font-weight: 700;
+    outline: none;
+    background: #F8FAFC;
+    transition: all 0.2s;
+  }
+  .field input:focus {
+    border-color: #6366F1;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+  }
+
+  /* Tactile Playful Buttons */
+  .btn {
+    border: none;
+    border-radius: 15px;
+    padding: 11px 18px;
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+    font-size: 0.96rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    transition: transform 0.12s, box-shadow 0.12s, filter 0.15s;
+    user-select: none;
+  }
+  .btn:hover { filter: brightness(1.04); }
+  .btn:active { transform: translateY(3px); }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #6366F1, #4F46E5);
+    color: #fff;
+    box-shadow: 0 4px 0 #3730A3;
+  }
+  .btn-primary:active { box-shadow: 0 1px 0 #3730A3; }
+
+  .btn-success {
+    background: linear-gradient(135deg, #22C55E, #16A34A);
+    color: #fff;
+    box-shadow: 0 4px 0 #15803D;
+  }
+  .btn-success:active { box-shadow: 0 1px 0 #15803D; }
+
+  .btn-whatsapp {
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: #fff;
+    box-shadow: 0 4px 0 #075E54;
+  }
+  .btn-whatsapp:active { box-shadow: 0 1px 0 #075E54; }
+
+  .btn-sheet {
+    background: linear-gradient(135deg, #0EA5E9, #0284C7);
+    color: #fff;
+    box-shadow: 0 4px 0 #0369A1;
+  }
+  .btn-sheet:active { box-shadow: 0 1px 0 #0369A1; }
+  .sheet-status {
+    margin-top: 8px;
+    font-size: 0.86rem;
+    font-weight: 800;
+    color: #0369A1;
+    min-height: 20px;
+  }
+
+  .btn-warning {
+    background: linear-gradient(135deg, #FBBF24, #F59E0B);
+    color: #78350F;
+    box-shadow: 0 4px 0 #B45309;
+  }
+  .btn-warning:active { box-shadow: 0 1px 0 #B45309; }
+
+  .btn-outline {
+    background: #FFFFFF;
+    color: var(--text);
+    border: 2.5px solid #CBD5E1;
+    box-shadow: 0 4px 0 #CBD5E1;
+  }
+  .btn-outline:active { box-shadow: 0 1px 0 #CBD5E1; }
+
+  .btn-danger {
+    background: #FEE2E2;
+    color: #B91C1C;
+    border: 2px solid #FCA5A5;
+    box-shadow: 0 3px 0 #FCA5A5;
+  }
+  .btn-sm { padding: 7px 13px; font-size: 0.85rem; border-radius: 12px; }
+
+  /* Section Header */
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .section-head h2 {
+    font-size: 1.25rem;
+    color: #1E3A8A;
+  }
+
+  /* Grade Selector (Kelas 1 - 6) */
+  .grade-menu {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .grade-btn {
+    background: #FFFFFF;
+    border: 2.5px solid #CBD5E1;
+    border-radius: 16px;
+    padding: 10px 8px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #CBD5E1;
+    transition: all 0.15s;
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #334155;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .grade-btn:hover {
+    transform: translateY(-2px);
+    border-color: #93C5FD;
+    background: #F8FAFC;
+  }
+  .grade-btn:active { transform: translateY(2px); }
+  .grade-btn.active {
+    background: linear-gradient(135deg, #F59E0B, #EA580C);
+    border-color: #C2410C;
+    color: #FFFFFF;
+    box-shadow: 0 4px 0 #9A3412;
+  }
+  .grade-tag {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 800;
+    opacity: 0.85;
+  }
+
+  /* Exam Menu Navigation */
+  .exam-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .exam-btn {
+    background: #FFFFFF;
+    border: 2.5px solid #CBD5E1;
+    border-radius: 18px;
+    padding: 13px 10px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #CBD5E1;
+    transition: all 0.16s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-family: inherit;
+  }
+  .exam-btn:hover {
+    transform: translateY(-2px);
+    border-color: #93C5FD;
+    background: #F8FAFC;
+  }
+  .exam-btn:active { transform: translateY(2px); }
+  .exam-btn.active {
+    background: linear-gradient(135deg, #6366F1 0%, #3B82F6 100%);
+    border-color: #4338CA;
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 #3730A3;
+  }
+  .exam-btn-icon { font-size: 1.5rem; line-height: 1; }
+  .exam-btn-title {
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .exam-btn-sub {
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: #F1F5F9;
+    color: #64748B;
+  }
+  .exam-btn.active .exam-btn-sub {
+    background: rgba(255, 255, 255, 0.24);
+    color: #FFFFFF;
+  }
+  .exam-btn-sub.ready {
+    background: #DCFCE7;
+    color: #15803D;
+  }
+  .exam-btn.active .exam-btn-sub.ready {
+    background: #FEF08A;
+    color: #854D0E;
+  }
+
+  /* Empty State Card */
+  .empty-state {
+    background: #FFFFFF;
+    border-radius: 26px;
+    padding: 40px 24px;
+    text-align: center;
+    border: 3px dashed #CBD5E1;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+  }
+  .empty-state-icon { font-size: 3.4rem; margin-bottom: 10px; }
+  .empty-state h3 { font-size: 1.32rem; color: #1E3A8A; margin-bottom: 6px; }
+  .empty-state p {
+    font-size: 0.96rem;
+    color: var(--muted);
+    max-width: 480px;
+    margin: 0 auto 16px;
+    font-weight: 700;
+  }
+
+  /* Subject Cards */
+  .subject-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .subject-card {
+    background: #FFFFFF;
+    border-radius: 22px;
+    padding: 18px;
+    border: 3px solid transparent;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .subject-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+  }
+  .subj-header { display: flex; align-items: center; gap: 13px; margin-bottom: 10px; }
+  .subj-icon {
+    width: 56px; height: 56px; border-radius: 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.9rem; color: #fff; flex-shrink: 0;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
+  }
+  .subj-title {
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+    font-size: 1.18rem; font-weight: 700; line-height: 1.2;
+  }
+  .subj-meta { font-size: 0.78rem; font-weight: 800; color: var(--muted); margin-top: 2px; }
+  .subj-desc { font-size: 0.83rem; color: #475569; line-height: 1.4; margin-bottom: 12px; }
+  .mini-bar { height: 8px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin-bottom: 10px; }
+  .mini-bar-fill { height: 100%; border-radius: 999px; transition: width 0.3s; }
+  .subj-foot { display: flex; align-items: center; justify-content: space-between; font-size: 0.82rem; font-weight: 800; }
+  .score-chip { padding: 4px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 800; }
+
+  /* Quiz View */
+  .quiz-topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 10px; margin-bottom: 14px;
+    background: #FFFFFF; padding: 12px 16px; border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  }
+  .progress-wrap {
+    background: #E2E8F0; border-radius: 999px; height: 14px; overflow: hidden;
+    margin-bottom: 14px; border: 2px solid #FFFFFF;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #34D399, #3B82F6, #F59E0B);
+    width: 0%; border-radius: 999px; transition: width 0.35s ease;
+  }
+
+  .tabs { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .tab-btn {
+    flex: 1; min-width: 130px; padding: 11px 14px; border-radius: 16px;
+    border: 2.5px solid #CBD5E1; background: #FFFFFF;
+    font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600;
+    font-size: 0.92rem; cursor: pointer; color: var(--muted);
+    box-shadow: 0 4px 0 #CBD5E1; transition: all 0.15s;
+  }
+  .tab-btn.active {
+    background: linear-gradient(135deg, #6366F1, #3B82F6);
+    color: #FFFFFF; border-color: #4F46E5; box-shadow: 0 4px 0 #3730A3;
+  }
+
+  .num-nav {
+    display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px;
+    background: rgba(255,255,255,0.75); padding: 10px; border-radius: 16px;
+  }
+  .num-btn {
+    width: 36px; height: 36px; border-radius: 11px;
+    border: 2px solid #CBD5E1; background: #FFFFFF;
+    font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 600;
+    font-size: 0.88rem; cursor: pointer; color: var(--text); transition: transform 0.12s;
+  }
+  .num-btn:hover { transform: scale(1.08); }
+  .num-btn.answered { background: #DCFCE7; border-color: #22C55E; color: #15803D; }
+  .num-btn.current {
+    background: #4F46E5; border-color: #3730A3; color: #FFFFFF;
+    transform: scale(1.1); box-shadow: 0 3px 8px rgba(79, 70, 229, 0.35);
+  }
+
+  .q-card {
+    background: #FFFFFF; border-radius: 24px; padding: 22px;
+    border: 3px solid #E2E8F0; box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+    margin-bottom: 16px;
+  }
+  .q-pill {
+    display: inline-block; background: #EEF2FF; color: #4338CA;
+    font-weight: 800; font-size: 0.84rem; padding: 5px 14px;
+    border-radius: 999px; margin-bottom: 12px;
+  }
+  .q-text {
+    font-size: 1.15rem; font-weight: 800; color: #0F172A;
+    margin-bottom: 16px; line-height: 1.45;
+  }
+
+  .opt-list { display: flex; flex-direction: column; gap: 11px; }
+  .opt-btn {
+    display: flex; align-items: center; gap: 12px; text-align: left;
+    padding: 13px 16px; border-radius: 16px; border: 2.5px solid #E2E8F0;
+    background: #F8FAFC; font-family: inherit; font-size: 1.03rem;
+    font-weight: 700; color: var(--text); cursor: pointer;
+    box-shadow: 0 4px 0 #E2E8F0; transition: all 0.14s;
+  }
+  .opt-btn:hover { border-color: #93C5FD; background: #EFF6FF; }
+  .opt-btn:active { transform: translateY(2px); }
+  .opt-letter {
+    width: 34px; height: 34px; border-radius: 50%; background: #E2E8F0;
+    color: #334155; display: flex; align-items: center; justify-content: center;
+    font-family: 'Fredoka', 'Nunito', sans-serif; font-weight: 700;
+    font-size: 0.95rem; flex-shrink: 0;
+  }
+  .opt-btn.selected {
+    border-color: #22C55E; background: #ECFDF5; color: #065F46;
+    box-shadow: 0 4px 0 #22C55E;
+  }
+  .opt-btn.selected .opt-letter { background: #22C55E; color: #FFFFFF; }
+
+  .text-input, .text-area {
+    width: 100%; padding: 14px 16px; border: 2.5px solid #CBD5E1;
+    border-radius: 16px; font-size: 1.03rem; font-family: inherit;
+    font-weight: 700; outline: none; background: #F8FAFC;
+  }
+  .text-input:focus, .text-area:focus {
+    border-color: #6366F1; background: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.14);
+  }
+  .text-area { min-height: 105px; resize: vertical; }
+
+  /* Drawing Canvas */
+  .canvas-box {
+    margin-top: 12px; border: 3px dashed #F59E0B; border-radius: 20px;
+    padding: 14px; background: #FFFBEB;
+  }
+  .canvas-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
+  .swatch {
+    width: 30px; height: 30px; border-radius: 50%; border: 3px solid #FFFFFF;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2); cursor: pointer; transition: transform 0.12s;
+  }
+  .swatch:hover { transform: scale(1.12); }
+  .swatch.active { box-shadow: 0 0 0 3px #1E293B; transform: scale(1.15); }
+  canvas.draw-pad {
+    width: 100%; height: 300px; background: #FFFFFF;
+    border: 2.5px solid #FDE68A; border-radius: 14px;
+    touch-action: none; cursor: crosshair; display: block;
+  }
+
+  .nav-actions {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 10px; margin-top: 16px; flex-wrap: wrap;
+  }
+
+  /* Result Screen */
+  .result-hero {
+    text-align: center; padding: 28px 20px;
+    background: linear-gradient(135deg, #FEF9C3 0%, #DCFCE7 55%, #DBEAFE 100%);
+    border-radius: 28px; border: 3px solid #FFFFFF;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09); margin-bottom: 20px;
+  }
+  .stars { font-size: 2.6rem; margin-bottom: 6px; letter-spacing: 4px; }
+  .big-score {
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+    font-size: 3.6rem; font-weight: 700; color: #4338CA;
+    line-height: 1.05; margin: 8px 0;
+  }
+  .score-breakdown {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0;
+  }
+  .sb-box {
+    background: #FFFFFF; border-radius: 18px; padding: 14px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  }
+  .sb-val { font-family: 'Fredoka', 'Nunito', sans-serif; font-size: 1.4rem; font-weight: 700; color: #4F46E5; }
+  .sb-lbl { font-size: 0.82rem; font-weight: 700; color: var(--muted); }
+
+  .review-item {
+    border: 2px solid #E2E8F0; border-radius: 16px; padding: 14px 16px;
+    margin-bottom: 10px; background: #FFFFFF;
+  }
+  .review-item.ok { border-left: 6px solid #22C55E; }
+  .review-item.no { border-left: 6px solid #EF4444; }
+  .review-item.essay { border-left: 6px solid #F59E0B; }
+  .ans-tag {
+    display: inline-block; font-size: 0.82rem; font-weight: 800;
+    padding: 3px 10px; border-radius: 999px; margin-top: 6px;
+  }
+  .ans-ok { background: #DCFCE7; color: #166534; }
+  .ans-no { background: #FEE2E2; color: #991B1B; }
+
+  .hidden { display: none !important; }
+
+  footer {
+    text-align: center; padding: 18px 16px; font-size: 0.88rem;
+    color: #475569; background: rgba(255, 255, 255, 0.85);
+    border-top: 2px solid #FFFFFF; margin-top: auto;
+  }
+  footer strong { color: #4338CA; }
+
+  .toast {
+    position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%);
+    background: #1E293B; color: #FFFFFF; padding: 11px 22px;
+    border-radius: 999px; font-size: 0.9rem; font-weight: 700;
+    z-index: 9999; box-shadow: 0 8px 22px rgba(0,0,0,0.22);
+  }
+
+  @media (max-width: 640px) {
+    .student-grid, .score-breakdown { grid-template-columns: 1fr; }
+    .grade-menu { grid-template-columns: repeat(3, 1fr); }
+    .exam-menu { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 1.45rem; }
+    .sound-btn { position: static; margin-bottom: 10px; display: inline-block; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="confetti-canvas"></canvas>
+
+<div class="container">
+  <!-- HOME VIEW -->
+  <div id="view-home">
+    <div class="hero">
+      <button class="sound-btn" id="btn-sound" onclick="toggleSound()">🔊 Suara: ON</button>
+      <div class="hero-badge">🌟 Portal Latihan Ujian • Tahun Ajaran 2026/2027</div>
+      <h1>Latihan Ujian SD IT Ar Raihan Bantul</h1>
+      <p>Yuk belajar sambil bermain! Pilih Kelas (1–6) dan Menu Ujian (ASTS 1, ASAS 1, ASTS 2, ASAS 2).</p>
+    </div>
+
+    <div class="card">
+      <div class="student-grid">
+        <div class="field">
+          <label for="inp-name">👧👦 Nama Lengkap Siswa</label>
+          <input type="text" id="inp-name" placeholder="Ketik namamu di sini..." oninput="saveProfile()">
+        </div>
+        <div class="field">
+          <label for="inp-class">🏫 Kelas / No. Absen</label>
+          <input type="text" id="inp-class" placeholder="Contoh: 1A / No. 05" oninput="saveProfile()">
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-bottom:10px;">
+      <h2>🏫 Pilih Kelas</h2>
+    </div>
+    <div class="grade-menu" id="grade-menu"></div>
+
+    <div class="section-head" style="margin-bottom:10px;">
+      <h2 id="exam-menu-heading">🗂️ Pilih Menu Ujian — Kelas 1</h2>
+    </div>
+    <div class="exam-menu" id="exam-menu"></div>
+
+    <div class="section-head">
+      <h2 id="exam-section-title">📚 Mata Pelajaran — Kelas 1 (ASAS 1)</h2>
+      <button class="btn btn-outline btn-sm" id="btn-reset-exam" onclick="resetAllData()">🗑️ Reset Progres</button>
+    </div>
+
+    <div class="subject-grid" id="subject-grid"></div>
+    <div class="empty-state hidden" id="empty-state"></div>
+  </div>
+
+  <!-- QUIZ VIEW -->
+  <div id="view-quiz" class="hidden">
+    <div class="quiz-topbar">
+      <button class="btn btn-outline btn-sm" onclick="goHome()">⬅️ Beranda</button>
+      <div style="text-align:center;flex:1;">
+        <div id="quiz-title" class="font-fun" style="font-size:1.18rem;color:#1E3A8A;"></div>
+        <div id="quiz-progress-text" style="font-size:0.84rem;font-weight:700;color:var(--muted);"></div>
+      </div>
+      <button class="btn btn-warning btn-sm" id="btn-mode" onclick="toggleViewMode()">📋 Lihat Semua</button>
+    </div>
+
+    <div class="progress-wrap"><div class="progress-fill" id="progress-fill"></div></div>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-mcq" onclick="switchPart('mcq')">A. Pilihan Ganda</button>
+      <button class="tab-btn" id="tab-isian" onclick="switchPart('isian')">B. Isian Pendek</button>
+      <button class="tab-btn" id="tab-esai" onclick="switchPart('esai')">C. Esai</button>
+    </div>
+
+    <div class="num-nav" id="num-nav"></div>
+    <div id="question-area"></div>
+
+    <div class="nav-actions">
+      <button class="btn btn-outline" id="btn-prev" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="btn-next" onclick="nextQuestion()">Selanjutnya ➡️</button>
+        <button class="btn btn-success" onclick="finishQuiz()">🎉 Selesai & Lihat Nilai</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULT VIEW -->
+  <div id="view-result" class="hidden">
+    <div class="quiz-topbar">
+      <button class="btn btn-outline btn-sm" onclick="goHome()">⬅️ Pilih Mapel Lain</button>
+      <button class="btn btn-primary btn-sm" onclick="retryCurrentSubject()">🔄 Kerjakan Ulang</button>
+    </div>
+
+    <div class="result-hero">
+      <div class="stars" id="res-stars">⭐⭐⭐</div>
+      <div id="res-mapel" class="font-fun" style="font-size:1.35rem;color:#1E3A8A;"></div>
+      <div id="res-student" style="font-size:0.96rem;font-weight:800;color:#475569;margin-top:2px;"></div>
+      <div class="big-score" id="res-score">0</div>
+      <div id="res-msg" style="font-weight:800;font-size:1.05rem;color:#065F46;margin-bottom:8px;"></div>
+
+      <div class="score-breakdown">
+        <div class="sb-box">
+          <div class="sb-val" id="res-mcq-stat">0/25</div>
+          <div class="sb-lbl">Pilihan Ganda (Benar)</div>
+        </div>
+        <div class="sb-box">
+          <div class="sb-val" id="res-isian-stat">0/10</div>
+          <div class="sb-lbl">Isian Pendek (Benar)</div>
+        </div>
+        <div class="sb-box">
+          <div class="sb-val" id="res-esai-stat">0/5</div>
+          <div class="sb-lbl">Esai (Ceklis Ortu/Guru)</div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
+        <button class="btn btn-sheet" id="btn-send-sheet" onclick="sendToSpreadsheet()">📊 Kirim Nilai ke Spreadsheet Guru</button>
+        <button class="btn btn-whatsapp" onclick="shareWhatsApp()">💬 Kirim via WhatsApp</button>
+        <button class="btn btn-outline" onclick="copySummary()">📋 Salin Ringkasan</button>
+      </div>
+      <div id="sheet-status" class="sheet-status"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-head" style="margin-bottom:8px;">
+        <h2>📝 Pembahasan & Penilaian Mandiri Esai</h2>
+      </div>
+      <p style="font-size:0.9rem;color:var(--muted);margin-bottom:14px;">
+        Nilai Pilihan Ganda dan Isian Pendek dihitung otomatis. Untuk Bagian C (Esai), orang tua atau guru dapat memberi tanda ceklis jika jawaban ananda sudah tepat agar masuk ke nilai akhir.
+      </p>
+      <div id="review-area"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Portal Latihan Ujian Kelas 1–6 — SD IT Ar Raihan Bantul</strong>
+</footer>
+
+<div id="toast" class="toast hidden"></div>
+
+<!-- Preload Kelas 1 agar langsung tampil tanpa jeda -->
+<script src="data/kelas1.js"></script>
+
+<script>
+// ============================================================
+// PENGATURAN GOOGLE SPREADSHEET (APPS SCRIPT WEB APP)
+// - Jika pakai 1 Spreadsheet terpusat (Kelas 1–6 jadi satu):
+//   cukup tempel URL Web App Anda di bagian "default".
+// - Jika tiap kelas pakai Spreadsheet wali kelas masing-masing:
+//   isi URL di kelas1, kelas2, dst. (otomatis menggantikan default).
+// ============================================================
+const SPREADSHEET_URLS = {
+  default: "TEMPEL_URL_WEB_APP_DI_SINI",
+  kelas1: "",
+  kelas2: "",
+  kelas3: "",
+  kelas4: "",
+  kelas5: "",
+  kelas6: ""
+};
+
+const GRADES = [
+  { id: "kelas1", num: 1, label: "Kelas 1", file: "data/kelas1.js", readyHint: "Aktif" },
+  { id: "kelas2", num: 2, label: "Kelas 2", file: "data/kelas2.js", readyHint: "Segera" },
+  { id: "kelas3", num: 3, label: "Kelas 3", file: "data/kelas3.js", readyHint: "Segera" },
+  { id: "kelas4", num: 4, label: "Kelas 4", file: "data/kelas4.js", readyHint: "Segera" },
+  { id: "kelas5", num: 5, label: "Kelas 5", file: "data/kelas5.js", readyHint: "Segera" },
+  { id: "kelas6", num: 6, label: "Kelas 6", file: "data/kelas6.js", readyHint: "Segera" }
+];
+
+window.PORTAL_DATA = window.PORTAL_DATA || {};
+const loadedScripts = { kelas1: true };
+
+// Safe storage
+const memStore = {};
+function safeGet(key) {
+  try { return window.localStorage.getItem(key); } catch (e) { return memStore[key] || null; }
+}
+function safeSet(key, val) {
+  try { window.localStorage.setItem(key, val); } catch (e) { memStore[key] = val; }
+}
+
+const STORAGE_KEY = "asas_sdit_arraihan_kls1_v3";
+let appState = {
+  name: "",
+  cls: "",
+  sound: true,
+  progress: {}
+};
+
+let currentGradeId = "kelas1";
+let currentExamId = "asas1";
+let currentSubject = null;
+let currentPart = "mcq";
+let currentIndex = 0;
+let showAllMode = false;
+let isSendingSheet = false;
+let hasSentSheetCurrent = false;
+
+function getActiveGradeObj() {
+  return GRADES.find(g => g.id === currentGradeId) || GRADES[0];
+}
+function getActiveGradeData() {
+  return window.PORTAL_DATA[currentGradeId] || { id: currentGradeId, label: getActiveGradeObj().label, exams: [] };
+}
+function getActiveExam() {
+  const exams = getActiveGradeData().exams || [];
+  return exams.find(e => e.id === currentExamId) || exams[0] || { id: currentExamId, shortName: currentExamId.toUpperCase(), fullName: "", icon: "📝", subjects: [] };
+}
+
+// Dynamic script loader for Kelas 2-6
+function ensureGradeLoaded(gradeId, callback) {
+  if (window.PORTAL_DATA[gradeId]) {
+    callback();
+    return;
+  }
+  const g = GRADES.find(x => x.id === gradeId);
+  if (!g) { callback(); return; }
+  if (loadedScripts[gradeId]) {
+    callback();
+    return;
+  }
+  const s = document.createElement("script");
+  s.src = g.file;
+  s.onload = () => {
+    loadedScripts[gradeId] = true;
+    callback();
+  };
+  s.onerror = () => {
+    loadedScripts[gradeId] = true;
+    callback();
+  };
+  document.body.appendChild(s);
+}
+
+// Sound Effects
+let audioCtx = null;
+function playTone(freq, dur, type) {
+  if (!appState.sound) return;
+  try {
+    if (!audioCtx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      audioCtx = new AC();
+    }
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = type || "sine";
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.09, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + dur);
+  } catch (e) {}
+}
+function sfxClick() { playTone(560, 0.08, "sine"); }
+function sfxSelect() { playTone(660, 0.09, "triangle"); }
+function sfxSuccess() {
+  playTone(523.25, 0.12, "triangle");
+  setTimeout(() => playTone(659.25, 0.12, "triangle"), 110);
+  setTimeout(() => playTone(783.99, 0.15, "triangle"), 220);
+  setTimeout(() => playTone(1046.5, 0.28, "triangle"), 340);
+}
+
+// Confetti
+function launchConfetti() {
+  const canvas = document.getElementById("confetti-canvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  const colors = ["#FF6B6B", "#FFD93D", "#6BCB77", "#4D96FF", "#C084FC", "#FF9A44"];
+  const pieces = [];
+  for (let i = 0; i < 110; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * -canvas.height * 0.6,
+      w: 8 + Math.random() * 7,
+      h: 6 + Math.random() * 6,
+      vx: (Math.random() - 0.5) * 4,
+      vy: 3 + Math.random() * 4.5,
+      rot: Math.random() * 360,
+      vrot: (Math.random() - 0.5) * 10,
+      color: colors[Math.floor(Math.random() * colors.length)]
+    });
+  }
+  let frame = 0;
+  function tick() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.rot += p.vrot;
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot * Math.PI / 180);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    });
+    frame++;
+    if (frame < 150) requestAnimationFrame(tick);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  tick();
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.remove("hidden");
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => el.classList.add("hidden"), 2500);
+}
+
+function loadState() {
+  const raw = safeGet(STORAGE_KEY);
+  if (raw) {
+    try { appState = Object.assign(appState, JSON.parse(raw)); } catch (e) {}
+  }
+  document.getElementById("inp-name").value = appState.name || "";
+  document.getElementById("inp-class").value = appState.cls || "";
+  updateSoundBtn();
+}
+
+function saveState() { safeSet(STORAGE_KEY, JSON.stringify(appState)); }
+
+function saveProfile() {
+  appState.name = document.getElementById("inp-name").value.trim();
+  appState.cls = document.getElementById("inp-class").value.trim();
+  saveState();
+}
+
+function toggleSound() {
+  appState.sound = !appState.sound;
+  updateSoundBtn();
+  saveState();
+  if (appState.sound) sfxClick();
+}
+
+function updateSoundBtn() {
+  document.getElementById("btn-sound").textContent = appState.sound ? "🔊 Suara: ON" : "🔇 Suara: OFF";
+}
+
+function getProgKey(gradeId, examId, subjId) {
+  // Pertahankan kunci lama untuk kelas1 + asas1 agar progres siswa sebelumnya tetap aman
+  if (gradeId === "kelas1" && examId === "asas1") return subjId;
+  return `${gradeId}_${examId}_${subjId}`;
+}
+
+function getSubjProg(subjId, examId, gradeId) {
+  const gId = gradeId || currentGradeId;
+  const eId = examId || currentExamId;
+  const key = getProgKey(gId, eId, subjId);
+  if (!appState.progress[key]) {
+    appState.progress[key] = { mcq: {}, isian: {}, esai: {}, esaiCheck: {}, drawings: {}, bestScore: null };
+  }
+  return appState.progress[key];
+}
+
+function countAnswered(subj) {
+  const p = getSubjProg(subj.id);
+  let c = 0;
+  for (let i = 0; i < subj.mcq.length; i++) if (p.mcq[i] !== undefined) c++;
+  for (let i = 0; i < subj.isian.length; i++) if ((p.isian[i] || "").trim() !== "") c++;
+  for (let i = 0; i < subj.esai.length; i++) {
+    if ((p.esai[i] || "").trim() !== "" || p.drawings[i]) c++;
+  }
+  return c;
+}
+
+function selectGrade(gradeId) {
+  sfxClick();
+  currentGradeId = gradeId;
+  ensureGradeLoaded(gradeId, () => {
+    const gData = getActiveGradeData();
+    const exams = gData.exams || [];
+    // Jika ujian yang sedang dipilih kosong, otomatis arahkan ke ujian pertama yang ada soalnya (jika ada)
+    const curEx = exams.find(e => e.id === currentExamId);
+    if (!curEx || curEx.subjects.length === 0) {
+      const firstReady = exams.find(e => e.subjects && e.subjects.length > 0);
+      if (firstReady) currentExamId = firstReady.id;
+    }
+    renderHome();
+  });
+}
+
+function selectExam(examId) {
+  sfxClick();
+  currentExamId = examId;
+  renderHome();
+}
+
+function renderGradeMenu() {
+  const menu = document.getElementById("grade-menu");
+  menu.innerHTML = "";
+  GRADES.forEach(g => {
+    const btn = document.createElement("button");
+    btn.className = "grade-btn" + (g.id === currentGradeId ? " active" : "");
+    btn.onclick = () => selectGrade(g.id);
+    const loaded = window.PORTAL_DATA[g.id];
+    let tagTxt = g.readyHint;
+    if (loaded && loaded.exams) {
+      const totalSubj = loaded.exams.reduce((acc, ex) => acc + (ex.subjects ? ex.subjects.length : 0), 0);
+      tagTxt = totalSubj > 0 ? `${totalSubj} Mapel` : "Segera";
+    }
+    btn.innerHTML = `<span>${g.label}</span><span class="grade-tag">${tagTxt}</span>`;
+    menu.appendChild(btn);
+  });
+}
+
+function renderExamMenu() {
+  const menu = document.getElementById("exam-menu");
+  menu.innerHTML = "";
+  const gData = getActiveGradeData();
+  const exams = gData.exams || [];
+  exams.forEach(ex => {
+    const btn = document.createElement("button");
+    btn.className = "exam-btn" + (ex.id === currentExamId ? " active" : "");
+    btn.onclick = () => selectExam(ex.id);
+    const count = (ex.subjects || []).length;
+    const subCls = count > 0 ? "exam-btn-sub ready" : "exam-btn-sub";
+    const subTxt = count > 0 ? `${count} Mapel Tersedia` : "Segera Hadir";
+    btn.innerHTML = `
+      <span class="exam-btn-icon">${ex.icon}</span>
+      <span class="exam-btn-title">${ex.shortName}</span>
+      <span class="${subCls}">${subTxt}</span>
+    `;
+    menu.appendChild(btn);
+  });
+}
+
+function renderHome() {
+  const gData = getActiveGradeData();
+  const exam = getActiveExam();
+  renderGradeMenu();
+  renderExamMenu();
+
+  document.getElementById("exam-menu-heading").textContent = `🗂️ Pilih Menu Ujian — ${gData.label}`;
+  document.getElementById("exam-section-title").textContent = `📚 Mata Pelajaran — ${gData.label} (${exam.shortName})`;
+
+  const grid = document.getElementById("subject-grid");
+  const emptyBox = document.getElementById("empty-state");
+  const resetBtn = document.getElementById("btn-reset-exam");
+  grid.innerHTML = "";
+
+  if (!exam.subjects || exam.subjects.length === 0) {
+    grid.classList.add("hidden");
+    emptyBox.classList.remove("hidden");
+    if (resetBtn) resetBtn.classList.add("hidden");
+    emptyBox.innerHTML = `
+      <div class="empty-state-icon">📦✨</div>
+      <h3>Soal ${gData.label} (${exam.shortName}) Belum Tersedia</h3>
+      <p>${exam.fullName || (exam.shortName + " " + gData.label)} masih dalam persiapan dan akan segera diunggah oleh guru. Sementara itu, yuk berlatih di soal yang sudah tersedia!</p>
+      <button class="btn btn-primary" onclick="currentGradeId='kelas1';currentExamId='asas1';renderHome();">🏆 Buka Kelas 1 — ASAS 1</button>
+    `;
+    return;
+  }
+
+  grid.classList.remove("hidden");
+  emptyBox.classList.add("hidden");
+  if (resetBtn) resetBtn.classList.remove("hidden");
+
+  exam.subjects.forEach(subj => {
+    const p = getSubjProg(subj.id);
+    const done = countAnswered(subj);
+    const total = subj.mcq.length + subj.isian.length + subj.esai.length;
+    const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+    const card = document.createElement("div");
+    card.className = "subject-card";
+    card.style.borderColor = subj.border;
+    card.onclick = () => startSubject(subj.id);
+
+    const scoreChip = p.bestScore !== null && p.bestScore !== undefined
+      ? `<span class="score-chip" style="background:${subj.bg};color:${subj.color};">⭐ Terbaik: ${p.bestScore}</span>`
+      : `<span class="score-chip" style="background:#F1F5F9;color:#64748B;">Mulai Latihan ▶</span>`;
+
+    card.innerHTML = `
+      <div>
+        <div class="subj-header">
+          <div class="subj-icon" style="background:${subj.grad};">${subj.icon}</div>
+          <div>
+            <div class="subj-title" style="color:${subj.color};">${subj.name}</div>
+            <div class="subj-meta">${subj.mcq.length} PG • ${subj.isian.length} Isian • ${subj.esai.length} Esai</div>
+          </div>
+        </div>
+        <div class="subj-desc">${subj.subtitle}</div>
+      </div>
+      <div>
+        <div class="mini-bar">
+          <div class="mini-bar-fill" style="width:${pct}%;background:${subj.grad};"></div>
+        </div>
+        <div class="subj-foot">
+          <span style="color:var(--muted);">Terisi ${done}/${total}</span>
+          ${scoreChip}
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function showView(name) {
+  ["home", "quiz", "result"].forEach(v => {
+    document.getElementById("view-" + v).classList.toggle("hidden", v !== name);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function goHome() {
+  sfxClick();
+  renderHome();
+  showView("home");
+}
+
+function startSubject(id) {
+  sfxClick();
+  const exam = getActiveExam();
+  currentSubject = exam.subjects.find(s => s.id === id);
+  currentPart = "mcq";
+  currentIndex = 0;
+  showAllMode = false;
+  document.getElementById("btn-mode").textContent = "📋 Lihat Semua";
+  renderQuiz();
+  showView("quiz");
+}
+
+function switchPart(part) {
+  sfxClick();
+  currentPart = part;
+  currentIndex = 0;
+  renderQuiz();
+}
+
+function toggleViewMode() {
+  sfxClick();
+  showAllMode = !showAllMode;
+  document.getElementById("btn-mode").textContent = showAllMode ? "🎯 Satu per Satu" : "📋 Lihat Semua";
+  renderQuiz();
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function renderQuiz() {
+  if (!currentSubject) return;
+  const gData = getActiveGradeData();
+  const exam = getActiveExam();
+  const p = getSubjProg(currentSubject.id);
+  const done = countAnswered(currentSubject);
+  const total = currentSubject.mcq.length + currentSubject.isian.length + currentSubject.esai.length;
+
+  document.getElementById("quiz-title").textContent = `${currentSubject.icon} ${currentSubject.name} • ${gData.label} (${exam.shortName})`;
+  document.getElementById("quiz-progress-text").textContent = `Terisi ${done} dari ${total} soal`;
+  document.getElementById("progress-fill").style.width = total > 0 ? Math.round((done / total) * 100) + "%" : "0%";
+
+  document.getElementById("tab-mcq").textContent = `A. Pilihan Ganda (${currentSubject.mcq.length})`;
+  document.getElementById("tab-isian").textContent = `B. Isian Pendek (${currentSubject.isian.length})`;
+  document.getElementById("tab-esai").textContent = `C. Esai (${currentSubject.esai.length})`;
+
+  ["mcq", "isian", "esai"].forEach(pt => {
+    document.getElementById("tab-" + pt).classList.toggle("active", pt === currentPart);
+  });
+
+  const list = currentSubject[currentPart];
+  const nav = document.getElementById("num-nav");
+  nav.innerHTML = "";
+  if (!showAllMode) {
+    nav.classList.remove("hidden");
+    list.forEach((_, idx) => {
+      const btn = document.createElement("button");
+      btn.className = "num-btn";
+      let isAns = false;
+      if (currentPart === "mcq") isAns = p.mcq[idx] !== undefined;
+      else if (currentPart === "isian") isAns = (p.isian[idx] || "").trim() !== "";
+      else isAns = (p.esai[idx] || "").trim() !== "" || !!p.drawings[idx];
+
+      if (isAns) btn.classList.add("answered");
+      if (idx === currentIndex) btn.classList.add("current");
+      btn.textContent = idx + 1;
+      btn.onclick = () => { sfxClick(); currentIndex = idx; renderQuiz(); };
+      nav.appendChild(btn);
+    });
+  } else {
+    nav.classList.add("hidden");
+  }
+
+  const area = document.getElementById("question-area");
+  area.innerHTML = "";
+
+  const letters = ["A", "B", "C", "D"];
+  const indices = showAllMode ? list.map((_, i) => i) : [currentIndex];
+  indices.forEach(idx => {
+    const item = list[idx];
+    if (!item) return;
+    const card = document.createElement("div");
+    card.className = "q-card";
+
+    if (currentPart === "mcq") {
+      let optsHtml = item.opts.map((opt, oi) => {
+        const sel = p.mcq[idx] === oi ? "selected" : "";
+        return `
+          <button class="opt-btn ${sel}" onclick="selectMcq(${idx}, ${oi})">
+            <span class="opt-letter">${letters[oi] || (oi + 1)}</span>
+            <span>${escapeHtml(opt)}</span>
+          </button>
+        `;
+      }).join("");
+      card.innerHTML = `
+        <div class="q-pill">Bagian A • Pilihan Ganda No. ${idx + 1}</div>
+        <div class="q-text">${escapeHtml(item.q)}</div>
+        <div class="opt-list">${optsHtml}</div>
+      `;
+    } else if (currentPart === "isian") {
+      const val = escapeHtml(p.isian[idx] || "");
+      card.innerHTML = `
+        <div class="q-pill" style="background:#FEF3C7;color:#92400E;">Bagian B • Isian Pendek No. ${idx + 1}</div>
+        <div class="q-text">${escapeHtml(item.q)}</div>
+        <input type="text" class="text-input" placeholder="Ketik jawaban singkat di sini..." value="${val}" oninput="inputIsian(${idx}, this.value)">
+      `;
+    } else {
+      const val = escapeHtml(p.esai[idx] || "");
+      let canvasHtml = "";
+      if (item.draw) {
+        canvasHtml = `
+          <div class="canvas-box">
+            <div style="font-weight:800;font-size:0.92rem;color:#B45309;margin-bottom:10px;">🎨 ${escapeHtml(currentSubject.canvasLabel)}</div>
+            <div class="canvas-tools" id="tools-${idx}">
+              <span class="swatch active" style="background:#1E293B" title="Hitam" onclick="setBrushColor(${idx},'#1E293B',this)"></span>
+              <span class="swatch" style="background:#EF4444" title="Merah" onclick="setBrushColor(${idx},'#EF4444',this)"></span>
+              <span class="swatch" style="background:#F97316" title="Oranye" onclick="setBrushColor(${idx},'#F97316',this)"></span>
+              <span class="swatch" style="background:#FACC15" title="Kuning" onclick="setBrushColor(${idx},'#FACC15',this)"></span>
+              <span class="swatch" style="background:#22C55E" title="Hijau" onclick="setBrushColor(${idx},'#22C55E',this)"></span>
+              <span class="swatch" style="background:#3B82F6" title="Biru" onclick="setBrushColor(${idx},'#3B82F6',this)"></span>
+              <span class="swatch" style="background:#A855F7" title="Ungu" onclick="setBrushColor(${idx},'#A855F7',this)"></span>
+              <span class="swatch" style="background:#EC4899" title="Pink" onclick="setBrushColor(${idx},'#EC4899',this)"></span>
+              <span class="swatch" style="background:#92400E" title="Cokelat" onclick="setBrushColor(${idx},'#92400E',this)"></span>
+              <span class="swatch" style="background:#FFFFFF" title="Penghapus" onclick="setBrushColor(${idx},'#FFFFFF',this)"></span>
+              <select class="btn btn-outline btn-sm" onchange="setBrushSize(${idx}, this.value)">
+                <option value="3">Tipis</option>
+                <option value="7" selected>Sedang</option>
+                <option value="14">Tebal</option>
+              </select>
+              <button class="btn btn-outline btn-sm" onclick="undoCanvas(${idx})">↩️ Undo</button>
+              <button class="btn btn-danger btn-sm" onclick="clearCanvas(${idx})">🧹 Hapus</button>
+            </div>
+            <canvas class="draw-pad" id="canvas-${idx}"></canvas>
+          </div>
+        `;
+      }
+      card.innerHTML = `
+        <div class="q-pill" style="background:#FCE7F3;color:#9D174D;">Bagian C • Esai No. ${idx + 1}</div>
+        <div class="q-text">${escapeHtml(item.q)}</div>
+        ${item.draw ? canvasHtml : `<textarea class="text-area" placeholder="Tulis jawabanmu di sini..." oninput="inputEsai(${idx}, this.value)">${val}</textarea>`}
+      `;
+    }
+    area.appendChild(card);
+
+    if (currentPart === "esai" && item.draw) initCanvas(idx);
+  });
+
+  const prevBtn = document.getElementById("btn-prev");
+  const nextBtn = document.getElementById("btn-next");
+  if (showAllMode) {
+    prevBtn.classList.add("hidden");
+    nextBtn.classList.add("hidden");
+  } else {
+    prevBtn.classList.remove("hidden");
+    nextBtn.classList.remove("hidden");
+    prevBtn.disabled = (currentPart === "mcq" && currentIndex === 0);
+    prevBtn.style.opacity = prevBtn.disabled ? "0.45" : "1";
+    const isLast = (currentPart === "esai" && currentIndex === currentSubject.esai.length - 1);
+    nextBtn.classList.toggle("hidden", isLast);
+  }
+}
+
+function selectMcq(idx, optIdx) {
+  sfxSelect();
+  const p = getSubjProg(currentSubject.id);
+  p.mcq[idx] = optIdx;
+  saveState();
+  renderQuiz();
+}
+
+function inputIsian(idx, val) {
+  const p = getSubjProg(currentSubject.id);
+  p.isian[idx] = val;
+  saveState();
+  updateProgressOnly();
+}
+
+function inputEsai(idx, val) {
+  const p = getSubjProg(currentSubject.id);
+  p.esai[idx] = val;
+  saveState();
+  updateProgressOnly();
+}
+
+function updateProgressOnly() {
+  const done = countAnswered(currentSubject);
+  const total = currentSubject.mcq.length + currentSubject.isian.length + currentSubject.esai.length;
+  document.getElementById("quiz-progress-text").textContent = `Terisi ${done} dari ${total} soal`;
+  document.getElementById("progress-fill").style.width = total > 0 ? Math.round((done / total) * 100) + "%" : "0%";
+}
+
+function prevQuestion() {
+  sfxClick();
+  if (currentIndex > 0) currentIndex--;
+  else if (currentPart === "isian") { currentPart = "mcq"; currentIndex = currentSubject.mcq.length - 1; }
+  else if (currentPart === "esai") { currentPart = "isian"; currentIndex = currentSubject.isian.length - 1; }
+  renderQuiz();
+}
+
+function nextQuestion() {
+  sfxClick();
+  const len = currentSubject[currentPart].length;
+  if (currentIndex < len - 1) currentIndex++;
+  else if (currentPart === "mcq") { currentPart = "isian"; currentIndex = 0; }
+  else if (currentPart === "isian") { currentPart = "esai"; currentIndex = 0; }
+  renderQuiz();
+}
+
+// Drawing Canvas
+const canvasState = {};
+function initCanvas(idx) {
+  const canvas = document.getElementById("canvas-" + idx);
+  if (!canvas) return;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = Math.max(rect.width, 320);
+  canvas.height = 300;
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  canvasState[idx] = { color: "#1E293B", size: 7, drawing: false, history: [] };
+  const p = getSubjProg(currentSubject.id);
+  if (p.drawings[idx]) {
+    const img = new Image();
+    img.onload = () => {
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      canvasState[idx].history.push(canvas.toDataURL("image/png"));
+    };
+    img.src = p.drawings[idx];
+  } else {
+    canvasState[idx].history.push(canvas.toDataURL("image/png"));
+  }
+
+  function getPos(e) {
+    const r = canvas.getBoundingClientRect();
+    const cx = e.touches ? e.touches[0].clientX : e.clientX;
+    const cy = e.touches ? e.touches[0].clientY : e.clientY;
+    return { x: (cx - r.left) * (canvas.width / r.width), y: (cy - r.top) * (canvas.height / r.height) };
+  }
+  function startDraw(e) {
+    e.preventDefault();
+    canvasState[idx].drawing = true;
+    const pos = getPos(e);
+    ctx.beginPath();
+    ctx.moveTo(pos.x, pos.y);
+  }
+  function moveDraw(e) {
+    if (!canvasState[idx].drawing) return;
+    e.preventDefault();
+    const pos = getPos(e);
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.strokeStyle = canvasState[idx].color;
+    ctx.lineWidth = canvasState[idx].size;
+    ctx.lineTo(pos.x, pos.y);
+    ctx.stroke();
+  }
+  function endDraw() {
+    if (!canvasState[idx].drawing) return;
+    canvasState[idx].drawing = false;
+    try {
+      const snap = canvas.toDataURL("image/png");
+      canvasState[idx].history.push(snap);
+      if (canvasState[idx].history.length > 25) canvasState[idx].history.shift();
+      p.drawings[idx] = snap;
+      saveState();
+      updateProgressOnly();
+    } catch (e) {}
+  }
+
+  canvas.addEventListener("mousedown", startDraw);
+  canvas.addEventListener("mousemove", moveDraw);
+  window.addEventListener("mouseup", endDraw);
+  canvas.addEventListener("touchstart", startDraw, { passive: false });
+  canvas.addEventListener("touchmove", moveDraw, { passive: false });
+  canvas.addEventListener("touchend", endDraw);
+}
+
+function setBrushColor(idx, color, el) {
+  if (canvasState[idx]) canvasState[idx].color = color;
+  const box = document.getElementById("tools-" + idx);
+  if (box) box.querySelectorAll(".swatch").forEach(s => s.classList.remove("active"));
+  if (el) el.classList.add("active");
+}
+function setBrushSize(idx, size) { if (canvasState[idx]) canvasState[idx].size = Number(size); }
+
+function undoCanvas(idx) {
+  const st = canvasState[idx];
+  const canvas = document.getElementById("canvas-" + idx);
+  if (!st || !canvas || st.history.length <= 1) return;
+  st.history.pop();
+  const prev = st.history[st.history.length - 1];
+  const ctx = canvas.getContext("2d");
+  const img = new Image();
+  img.onload = () => {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    const p = getSubjProg(currentSubject.id);
+    p.drawings[idx] = prev;
+    saveState();
+  };
+  img.src = prev;
+}
+
+function clearCanvas(idx) {
+  const canvas = document.getElementById("canvas-" + idx);
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  if (canvasState[idx]) canvasState[idx].history = [canvas.toDataURL("image/png")];
+  const p = getSubjProg(currentSubject.id);
+  delete p.drawings[idx];
+  saveState();
+  updateProgressOnly();
+}
+
+// Grading
+function normalizeText(s) {
+  return String(s || "").toLowerCase().replace(/[()!?.,\-']/g, " ").replace(/\s+/g, " ").trim();
+}
+function checkIsianCorrect(userAns, keyAns) {
+  const u = normalizeText(userAns);
+  if (!u) return false;
+  const variants = keyAns.split("/").map(v => normalizeText(v));
+  for (let v of variants) {
+    if (u === v) return true;
+    if (v.length >= 4 && u.includes(v)) return true;
+  }
+  return false;
+}
+
+function calculateScores(subj) {
+  const p = getSubjProg(subj.id);
+  let mcqRight = 0;
+  subj.mcq.forEach((item, i) => { if (p.mcq[i] === item.ans) mcqRight++; });
+  let isianRight = 0;
+  subj.isian.forEach((item, i) => { if (checkIsianCorrect(p.isian[i], item.ans)) isianRight++; });
+  let esaiRight = 0;
+  subj.esai.forEach((_, i) => { if (p.esaiCheck[i]) esaiRight++; });
+
+  const pgPts = subj.mcq.length > 0 ? (mcqRight / subj.mcq.length) * 50 : 0;
+  const isPts = subj.isian.length > 0 ? (isianRight / subj.isian.length) * 25 : 0;
+  const esPts = subj.esai.length > 0 ? (esaiRight / subj.esai.length) * 25 : 0;
+  const totalScore = Math.round(pgPts + isPts + esPts);
+  return { mcqRight, isianRight, esaiRight, totalScore };
+}
+
+function resetSheetBtnUI(msg) {
+  hasSentSheetCurrent = false;
+  const btn = document.getElementById("btn-send-sheet");
+  const st = document.getElementById("sheet-status");
+  if (btn) { btn.disabled = false; btn.textContent = "📊 Kirim Nilai ke Spreadsheet Guru"; }
+  if (st) st.textContent = msg || "";
+}
+
+function finishQuiz() {
+  sfxSuccess();
+  resetSheetBtnUI("");
+  renderResult();
+  showView("result");
+  launchConfetti();
+}
+
+function toggleEsaiCheck(idx, checked) {
+  const p = getSubjProg(currentSubject.id);
+  p.esaiCheck[idx] = checked;
+  saveState();
+  if (hasSentSheetCurrent) {
+    resetSheetBtnUI("Nilai esai diperbarui. Klik tombol di atas untuk mengirim ulang nilai terbaru.");
+  }
+  renderResult();
+}
+
+function getSpreadsheetUrlForGrade(gradeId) {
+  const specific = (SPREADSHEET_URLS[gradeId] || "").trim();
+  if (specific && !specific.includes("TEMPEL_URL")) return specific;
+  return (SPREADSHEET_URLS.default || "").trim();
+}
+
+async function sendToSpreadsheet() {
+  if (isSendingSheet) return;
+  const targetUrl = getSpreadsheetUrlForGrade(currentGradeId);
+  if (!targetUrl || targetUrl.includes("TEMPEL_URL_WEB_APP")) {
+    alert("URL Google Spreadsheet belum dipasang.\n\nBuka file index.html, lalu ganti TEMPEL_URL_WEB_APP_DI_SINI dengan URL Web App dari Google Apps Script Anda.");
+    return;
+  }
+
+  if (!appState.name) {
+    const inputNama = prompt("Masukkan Nama Lengkap Siswa terlebih dahulu:");
+    if (!inputNama || !inputNama.trim()) {
+      showToast("Pengiriman dibatalkan. Nama siswa wajib diisi.");
+      return;
+    }
+    appState.name = inputNama.trim();
+    document.getElementById("inp-name").value = appState.name;
+    saveState();
+    renderResult();
+  }
+  if (!appState.cls) {
+    const inputKelas = prompt("Masukkan Kelas / No. Absen (contoh: 1A / No. 05):");
+    if (inputKelas && inputKelas.trim()) {
+      appState.cls = inputKelas.trim();
+      document.getElementById("inp-class").value = appState.cls;
+      saveState();
+      renderResult();
+    }
+  }
+
+  const gData = getActiveGradeData();
+  const exam = getActiveExam();
+  const sc = calculateScores(currentSubject);
+  const payload = {
+    nama: appState.name,
+    kelas: appState.cls || gData.label,
+    jenjang: gData.label,
+    ujian: `${gData.label} - ${exam.shortName}`,
+    mapel: `${exam.shortName} - ${currentSubject.name}`,
+    pg: sc.mcqRight,
+    isian: sc.isianRight,
+    esai: sc.esaiRight,
+    total: sc.totalScore
+  };
+
+  const btn = document.getElementById("btn-send-sheet");
+  const st = document.getElementById("sheet-status");
+  isSendingSheet = true;
+  if (btn) { btn.disabled = true; btn.textContent = "⏳ Mengirim nilai..."; }
+  if (st) { st.style.color = "#0369A1"; st.textContent = "Sedang mengirim hasil ke Spreadsheet Guru..."; }
+
+  try {
+    await fetch(targetUrl, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+    hasSentSheetCurrent = true;
+    sfxSuccess();
+    if (btn) { btn.disabled = false; btn.textContent = "✅ Terkirim! (Kirim Ulang jika perlu)"; }
+    if (st) { st.style.color = "#15803D"; st.textContent = "✓ Nilai berhasil dikirim ke Spreadsheet Guru!"; }
+    showToast("Nilai berhasil dikirim ke Spreadsheet!");
+  } catch (err) {
+    if (btn) { btn.disabled = false; btn.textContent = "📊 Coba Kirim Lagi ke Spreadsheet"; }
+    if (st) { st.style.color = "#DC2626"; st.textContent = "✗ Gagal mengirim. Pastikan koneksi aktif."; }
+    showToast("Gagal mengirim. Periksa koneksi Anda.");
+  } finally {
+    isSendingSheet = false;
+  }
+}
+
+function renderResult() {
+  const gData = getActiveGradeData();
+  const exam = getActiveExam();
+  const subj = currentSubject;
+  const p = getSubjProg(subj.id);
+  const sc = calculateScores(subj);
+
+  if (p.bestScore === null || p.bestScore === undefined || sc.totalScore > p.bestScore) {
+    p.bestScore = sc.totalScore;
+    saveState();
+  }
+
+  document.getElementById("res-mapel").textContent = `${subj.icon} ${subj.name} — ${gData.label} (${exam.shortName})`;
+  const sName = appState.name || `Siswa ${gData.label}`;
+  const sCls = appState.cls ? ` (${appState.cls})` : "";
+  document.getElementById("res-student").textContent = `${sName}${sCls}`;
+  document.getElementById("res-score").textContent = sc.totalScore;
+
+  let stars = "⭐";
+  let msg = "Terus semangat berlatih ya, Nak! Kamu pasti bisa! 💪";
+  if (sc.totalScore >= 90) { stars = "⭐⭐⭐"; msg = "MasyaAllah, Hebat Sekali! Bintang 3 untukmu! 🏆"; }
+  else if (sc.totalScore >= 75) { stars = "⭐⭐⭐"; msg = "Bagus Sekali! Pertahankan prestasimu ya! 🎉"; }
+  else if (sc.totalScore >= 60) { stars = "⭐⭐"; msg = "Cukup Bagus! Yuk pelajari lagi bagian yang masih keliru! 😊"; }
+
+  document.getElementById("res-stars").textContent = stars;
+  document.getElementById("res-msg").textContent = msg;
+  document.getElementById("res-mcq-stat").textContent = `${sc.mcqRight}/${subj.mcq.length}`;
+  document.getElementById("res-isian-stat").textContent = `${sc.isianRight}/${subj.isian.length}`;
+  document.getElementById("res-esai-stat").textContent = `${sc.esaiRight}/${subj.esai.length}`;
+
+  const letters = ["A", "B", "C", "D"];
+  const area = document.getElementById("review-area");
+  let html = `<h3 style="margin:10px 0 10px;color:#1E3A8A;">A. Pembahasan Pilihan Ganda</h3>`;
+  subj.mcq.forEach((item, i) => {
+    const uIdx = p.mcq[i];
+    const ok = uIdx === item.ans;
+    const uTxt = uIdx !== undefined ? `${letters[uIdx]}. ${item.opts[uIdx]}` : "(Belum dijawab)";
+    const kTxt = `${letters[item.ans]}. ${item.opts[item.ans]}`;
+    html += `
+      <div class="review-item ${ok ? 'ok' : 'no'}">
+        <div style="font-weight:800;font-size:0.95rem;">${i + 1}. ${escapeHtml(item.q)}</div>
+        <div style="font-size:0.88rem;margin-top:4px;">Jawabanmu: <strong>${escapeHtml(uTxt)}</strong></div>
+        ${ok
+          ? `<span class="ans-tag ans-ok">✓ Benar</span>`
+          : `<span class="ans-tag ans-no">✗ Kurang Tepat</span> <span style="font-size:0.86rem;">Kunci: <strong>${escapeHtml(kTxt)}</strong></span>`
+        }
+      </div>
+    `;
+  });
+
+  html += `<h3 style="margin:18px 0 10px;color:#1E3A8A;">B. Pembahasan Isian Pendek</h3>`;
+  subj.isian.forEach((item, i) => {
+    const uTxt = (p.isian[i] || "").trim();
+    const ok = checkIsianCorrect(uTxt, item.ans);
+    html += `
+      <div class="review-item ${ok ? 'ok' : 'no'}">
+        <div style="font-weight:800;font-size:0.95rem;">${i + 1}. ${escapeHtml(item.q)}</div>
+        <div style="font-size:0.88rem;margin-top:4px;">Jawabanmu: <strong>${escapeHtml(uTxt || '(Belum dijawab)')}</strong></div>
+        ${ok
+          ? `<span class="ans-tag ans-ok">✓ Benar</span>`
+          : `<span class="ans-tag ans-no">✗ Periksa Kembali</span> <span style="font-size:0.86rem;">Kunci: <strong>${escapeHtml(item.ans)}</strong></span>`
+        }
+      </div>
+    `;
+  });
+
+  html += `<h3 style="margin:18px 0 10px;color:#1E3A8A;">C. Penilaian Esai (Panduan Orang Tua / Guru)</h3>`;
+  subj.esai.forEach((item, i) => {
+    const uTxt = (p.esai[i] || "").trim();
+    const checked = p.esaiCheck[i] ? "checked" : "";
+    const drawPreview = (item.draw && p.drawings[i])
+      ? `<div style="margin-top:8px;"><img src="${p.drawings[i]}" alt="Hasil Gambar Siswa" style="max-width:100%;max-height:220px;border:2px solid #FDE68A;border-radius:12px;"></div>`
+      : "";
+    html += `
+      <div class="review-item essay">
+        <div style="font-weight:800;font-size:0.95rem;">${i + 1}. ${escapeHtml(item.q)}</div>
+        ${item.draw
+          ? (drawPreview || `<div style="font-size:0.86rem;color:var(--muted);margin-top:4px;">(Belum menggambar di kanvas)</div>`)
+          : `<div style="font-size:0.88rem;margin-top:4px;">Jawabanmu: <strong>${escapeHtml(uTxt || '(Belum dijawab)')}</strong></div>`
+        }
+        <div style="font-size:0.86rem;color:#065F46;background:#ECFDF5;padding:8px 12px;border-radius:10px;margin-top:8px;">
+          <strong>Panduan Kunci:</strong> ${escapeHtml(item.ans)}
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:0.88rem;font-weight:800;cursor:pointer;color:#1E3A8A;">
+          <input type="checkbox" style="width:18px;height:18px;" ${checked} onchange="toggleEsaiCheck(${i}, this.checked)"> Tandai Jawaban Esai Ini Benar
+        </label>
+      </div>
+    `;
+  });
+
+  area.innerHTML = html;
+}
+
+function getSummaryText() {
+  const gData = getActiveGradeData();
+  const exam = getActiveExam();
+  const sc = calculateScores(currentSubject);
+  const sName = appState.name || `Siswa ${gData.label}`;
+  const sCls = appState.cls || gData.label;
+  return [
+    `*Laporan Latihan ${gData.label} (${exam.shortName})*`,
+    `SD IT Ar Raihan Bantul`,
+    `Nama: ${sName}`,
+    `Kelas: ${sCls}`,
+    `Ujian: ${exam.shortName}`,
+    `Mapel: ${currentSubject.name}`,
+    `Pilihan Ganda: ${sc.mcqRight}/${currentSubject.mcq.length}`,
+    `Isian Pendek: ${sc.isianRight}/${currentSubject.isian.length}`,
+    `Esai (Ceklis Ortu/Guru): ${sc.esaiRight}/${currentSubject.esai.length}`,
+    `*Total Nilai: ${sc.totalScore}*`
+  ].join("\n");
+}
+
+function shareWhatsApp() {
+  window.open("https://wa.me/?text=" + encodeURIComponent(getSummaryText()), "_blank");
+}
+
+function copySummary() {
+  const txt = getSummaryText();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => showToast("Ringkasan nilai berhasil disalin!"));
+  } else {
+    const ta = document.createElement("textarea");
+    ta.value = txt;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    document.body.removeChild(ta);
+    showToast("Ringkasan nilai berhasil disalin!");
+  }
+}
+
+function retryCurrentSubject() {
+  if (!confirm("Ulangi pengerjaan mata pelajaran " + currentSubject.name + "? Jawaban saat ini akan dikosongkan.")) return;
+  const key = getProgKey(currentGradeId, currentExamId, currentSubject.id);
+  const best = getSubjProg(currentSubject.id).bestScore;
+  appState.progress[key] = { mcq: {}, isian: {}, esai: {}, esaiCheck: {}, drawings: {}, bestScore: best };
+  saveState();
+  startSubject(currentSubject.id);
+}
+
+function resetAllData() {
+  if (!confirm("Hapus semua progres dan nilai tersimpan?")) return;
+  appState.progress = {};
+  saveState();
+  renderHome();
+  showToast("Semua progres telah direset.");
+}
+
+// Init
+loadState();
+renderHome();
+</script>
+</body>
+</html>
