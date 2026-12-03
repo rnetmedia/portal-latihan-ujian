@@ -763,7 +763,7 @@ const GRADES = [
   { id: "kelas2", num: 2, label: "Kelas 2", file: "data/kelas2.js", readyHint: "Segera" },
   { id: "kelas3", num: 3, label: "Kelas 3", file: "data/kelas3.js", readyHint: "Segera" },
   { id: "kelas4", num: 4, label: "Kelas 4", file: "data/kelas4.js", readyHint: "Segera" },
-  { id: "kelas5", num: 5, label: "Kelas 5", file: "data/kelas5.js", readyHint: "Segera" },
+  { id: "kelas5", num: 5, label: "Kelas 5", file: "data/kelas5.js", readyHint: "Aktif" },
   { id: "kelas6", num: 6, label: "Kelas 6", file: "data/kelas6.js", readyHint: "Segera" }
 ];
 
@@ -820,7 +820,7 @@ function ensureGradeLoaded(gradeId, callback) {
     return;
   }
   const s = document.createElement("script");
-  s.src = g.file;
+  s.src = g.file + "?v=" + Date.now();
   s.onload = () => {
     loadedScripts[gradeId] = true;
     callback();
