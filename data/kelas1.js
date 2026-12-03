@@ -1,4 +1,4 @@
-// Data Soal Kelas 1 — SD IT Ar Raihan Bantul
+// Data Soal Kelas 1 — SD IT Ar Raihan Bantul (ASTS 1 & ASAS 1)
 window.PORTAL_DATA = window.PORTAL_DATA || {};
 window.PORTAL_DATA.kelas1 = {
   "id": "kelas1",
@@ -9,7 +9,2771 @@ window.PORTAL_DATA.kelas1 = {
       "shortName": "ASTS 1",
       "fullName": "Asesmen Sumatif Tengah Semester 1 — Kelas 1",
       "icon": "📝",
-      "subjects": []
+      "subjects": [
+        {
+          "id": "bindo",
+          "name": "Bahasa Indonesia",
+          "subtitle": "1. Perkenalan • 2. Persiapan Membaca & Menulis • 3. Huruf Vokal & Konsonan • 4. Panca Indra • 5. Huruf Kapital",
+          "icon": "📖",
+          "grad": "linear-gradient(135deg, #4FACFE 0%, #0077FF 100%)",
+          "color": "#2563EB",
+          "bg": "#EFF6FF",
+          "border": "#BFDBFE",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "Saat pertama kali bertemu teman baru di kelas, kita sebaiknya mengucapkan ....",
+              "opts": [
+                "salam dan menyebutkan nama",
+                "langsung pergi bermain",
+                "diam dan menunduk terus"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Kalimat yang tepat saat memperkenalkan diri kepada teman baru adalah ....",
+              "opts": [
+                "Siapa namamu?",
+                "Halo, nama saya Salman.",
+                "Ayo kita pulang sekarang!"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Saat teman sedang memperkenalkan dirinya di depan kelas, sikap kita sebaiknya ....",
+              "opts": [
+                "berbicara keras dengan teman sebelah",
+                "berlari mengelilingi kelas",
+                "mendengarkan dengan sopan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Posisi badan yang benar saat sedang belajar membaca di meja adalah ....",
+              "opts": [
+                "duduk tegak dan tidak membungkuk",
+                "tiduran tengkurap di lantai",
+                "kepala diletakkan di atas buku"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Cara memegang pensil yang benar saat menulis adalah menggunakan ....",
+              "opts": [
+                "seluruh telapak tangan mengepal",
+                "ibu jari, jari telunjuk, dan jari tengah",
+                "kedua tangan sekaligus"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jarak mata yang sehat ke buku saat membaca kira-kira sepanjang ....",
+              "opts": [
+                "5 cm (sangat dekat)",
+                "1 meter (sangat jauh)",
+                "30 cm (kira-kira satu penggaris)"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Agar mata tidak cepat lelah dan tetap sehat, kita harus membaca di tempat yang ....",
+              "opts": [
+                "cukup terang",
+                "gelap gulita",
+                "redup tanpa lampu"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Cara membalik halaman buku yang benar agar tidak sobek adalah ....",
+              "opts": [
+                "ditarik dengan cepat dan keras",
+                "dibalik perlahan dari sudut kanan bawah",
+                "dilipat dulu bagian tengahnya"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Huruf dalam abjad A sampai Z dibagi menjadi dua kelompok, yaitu huruf vokal dan huruf ....",
+              "opts": [
+                "angka",
+                "kapital",
+                "konsonan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Berikut ini yang merupakan kelompok huruf vokal adalah ....",
+              "opts": [
+                "a, i, u, e, o",
+                "b, c, d, f, g",
+                "m, n, p, q, r"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Huruf konsonan pada kata 'ibu' adalah ....",
+              "opts": [
+                "i dan u",
+                "b",
+                "i dan b"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Pada kata 'topi', huruf vokalnya adalah ....",
+              "opts": [
+                "t dan p",
+                "t dan o",
+                "o dan i"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Banyak huruf konsonan pada kata 'meja' adalah ... huruf.",
+              "opts": [
+                "2",
+                "3",
+                "4"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Banyak huruf vokal pada kata 'kelinci' adalah ... huruf.",
+              "opts": [
+                "2",
+                "3",
+                "4"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Kata berikut yang diawali dengan huruf vokal adalah ....",
+              "opts": [
+                "bola",
+                "kucing",
+                "apel"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Manusia memiliki lima alat indra yang disebut ....",
+              "opts": [
+                "panca indra",
+                "panca sila",
+                "panca warna"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Panca indra yang digunakan untuk melihat gambar di buku cerita adalah ....",
+              "opts": [
+                "telinga",
+                "mata",
+                "hidung"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Ketika ibu memasak nasi goreng yang harum, kita mencium aromanya menggunakan ....",
+              "opts": [
+                "lidah",
+                "kulit",
+                "hidung"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Kita dapat mendengar suara bel masuk sekolah menggunakan ....",
+              "opts": [
+                "telinga",
+                "mata",
+                "lidah"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Rasa manis pada madu dan rasa asam pada jeruk nipis dapat kita rasakan dengan ....",
+              "opts": [
+                "hidung",
+                "lidah",
+                "kulit"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Untuk merasakan halus lembutnya bulu kucing atau kasarnya batu, kita menggunakan ....",
+              "opts": [
+                "mata",
+                "telinga",
+                "kulit"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Huruf besar yang digunakan di awal kalimat atau awal nama orang disebut huruf ....",
+              "opts": [
+                "kapital",
+                "vokal",
+                "kecil"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Penulisan nama orang yang benar sesuai aturan huruf kapital adalah ....",
+              "opts": [
+                "zahra",
+                "Zahra",
+                "zAHRA"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Penulisan kalimat yang benar menggunakan huruf kapital di awal kalimat adalah ....",
+              "opts": [
+                "adik sedang membaca buku.",
+                "Adik Sedang Membaca Buku.",
+                "Adik sedang membaca buku."
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Pada kalimat 'Raka bermain bola bersama Dito.', kata yang harus diawali huruf kapital adalah ....",
+              "opts": [
+                "Raka dan Dito",
+                "bermain dan bola",
+                "bola dan bersama"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Saat berkenalan dengan teman baru, kita harus berbicara dengan sopan dan ....",
+              "ans": "ramah"
+            },
+            {
+              "q": "Posisi punggung saat menulis di meja harus ....",
+              "ans": "tegak / lurus"
+            },
+            {
+              "q": "Membaca sambil tiduran dapat membuat mata cepat ....",
+              "ans": "lelah / sakit"
+            },
+            {
+              "q": "Huruf vokal berjumlah ... huruf.",
+              "ans": "5 / lima"
+            },
+            {
+              "q": "Huruf konsonan pada kata 'api' adalah huruf ....",
+              "ans": "p"
+            },
+            {
+              "q": "Huruf vokal pada kata 'buku' adalah huruf ....",
+              "ans": "u"
+            },
+            {
+              "q": "Panca indra yang berguna untuk mendengar suara adalah ....",
+              "ans": "telinga"
+            },
+            {
+              "q": "Panca indra yang berguna untuk mengecap rasa makanan adalah ....",
+              "ans": "lidah"
+            },
+            {
+              "q": "Huruf pertama pada setiap awal kalimat harus ditulis dengan huruf ....",
+              "ans": "kapital / besar"
+            },
+            {
+              "q": "Penulisan nama 'farhan' yang benar dengan huruf kapital adalah ....",
+              "ans": "Farhan"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Tuliskan contoh kalimat perkenalan dirimu yang berisi nama panggilan dan alamat rumah!",
+              "ans": "Contoh: Halo teman-teman, nama saya Rania. Rumah saya di Bantul.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 3 hal yang harus diperhatikan saat membaca buku agar mata tetap sehat!",
+              "ans": "Duduk dengan posisi tegak, membaca di tempat yang terang, dan menjaga jarak mata dengan buku sekitar 30 cm.",
+              "draw": false
+            },
+            {
+              "q": "Tuliskan semua huruf vokal dan sebutkan 2 contoh kata yang diawali huruf vokal!",
+              "ans": "Huruf vokal: a, i, u, e, o. Contoh kata: apel, ikan, ular, ember, obat.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 5 panca indra manusia beserta fungsinya masing-masing!",
+              "ans": "Mata (melihat), telinga (mendengar), hidung (mencium bau), lidah (mengecap rasa), kulit (meraba).",
+              "draw": false
+            },
+            {
+              "q": "Perbaiki kalimat berikut dengan huruf kapital yang benar: 'siti dan beni pergi ke taman.'",
+              "ans": "Siti dan Beni pergi ke taman.",
+              "draw": false
+            }
+          ]
+        },
+        {
+          "id": "pjok",
+          "name": "PJOK",
+          "subtitle": "Serunya Gerak Nonlokomotor: 1. Pengertian • 2. Contoh Gerak Nonlokomotor • 3. Permainan Sederhana",
+          "icon": "⚽",
+          "grad": "linear-gradient(135deg, #4ADE80 0%, #16A34A 100%)",
+          "color": "#16A34A",
+          "bg": "#F0FDF4",
+          "border": "#BBF7D0",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "Gerak tubuh yang dilakukan di tempat tanpa berpindah posisi disebut gerak ....",
+              "opts": [
+                "nonlokomotor",
+                "lokomotor",
+                "manipulatif"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Ciri utama dari gerak nonlokomotor adalah kaki kita ....",
+              "opts": [
+                "berlari menjauh",
+                "tetap berada di tempat semula",
+                "melompat ke depan terus"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Berikut ini yang merupakan contoh gerak nonlokomotor adalah ....",
+              "opts": [
+                "berlari keliling lapangan",
+                "berjalan ke kantin",
+                "mengayunkan kedua lengan di tempat"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Gerakan memutar kepala perlahan ke kiri dan ke kanan melatih kelenturan otot ....",
+              "opts": [
+                "leher",
+                "kaki",
+                "pinggang"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Gerakan menganggukkan kepala ke atas dan ke bawah dilakukan dengan tempo yang ....",
+              "opts": [
+                "sangat cepat dan keras",
+                "pelan dan hati-hati",
+                "sambil berlari"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Mengayunkan kedua lengan ke depan dan ke belakang di tempat melatih sendi ....",
+              "opts": [
+                "lutut",
+                "pergelangan kaki",
+                "bahu"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Gerakan memutar kedua lengan seperti baling-baling pesawat termasuk gerak ....",
+              "opts": [
+                "nonlokomotor",
+                "berpindah tempat",
+                "menggunakan bola"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Gerakan menundukkan badan ke depan sampai tangan menyentuh ujung jari kaki disebut ....",
+              "opts": [
+                "meliuk",
+                "membungkuk",
+                "jongkok"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Meliukkan badan ke samping kanan dan ke samping kiri berguna untuk melenturkan otot ....",
+              "opts": [
+                "leher",
+                "jari kaki",
+                "pinggang"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Saat melakukan gerakan meliukkan badan seperti pohon tertiup angin, kedua tangan diangkat ke ....",
+              "opts": [
+                "atas kepala",
+                "belakang lutut",
+                "bawah sepatu"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Gerakan menekuk lutut lalu meluruskannya kembali di tempat melatih kekuatan otot ....",
+              "opts": [
+                "tangan",
+                "kaki",
+                "leher"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Sikap berdiri dengan satu kaki diangkat dan kedua tangan direntangkan ke samping melatih ....",
+              "opts": [
+                "kecepatan lari",
+                "kekuatan suara",
+                "keseimbangan tubuh"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Gerakan berdiri satu kaki sambil merentangkan tangan menyerupai sikap burung ....",
+              "opts": [
+                "bangau",
+                "cacing",
+                "ikan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Sebelum melakukan permainan gerak nonlokomotor, kita harus melakukan ... terlebih dahulu.",
+              "opts": [
+                "tidur sebentar",
+                "pemanasan",
+                "makan banyak"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Tujuan melakukan pemanasan sebelum berolahraga adalah agar otot tidak ....",
+              "opts": [
+                "kuat",
+                "lentur",
+                "cedera atau kram"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Permainan 'Kepala, Pundak, Lutut, Kaki' merupakan permainan sederhana yang melatih gerak ....",
+              "opts": [
+                "nonlokomotor",
+                "berenang",
+                "bersepeda"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Saat bermain 'Pohon Tertiup Angin', ketika guru berkata 'angin ke kanan!', kita meliukkan badan ke arah ....",
+              "opts": [
+                "kiri",
+                "kanan",
+                "belakang"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Dalam permainan 'Tarik-Menarik Berpasangan' tanpa berpindah tempat, kita saling berpegangan ....",
+              "opts": [
+                "kepala",
+                "sepatu",
+                "tangan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Saat bermain gerak di tempat bersama teman, kita harus bersikap ....",
+              "opts": [
+                "tertib dan menjaga jarak aman",
+                "saling mendorong teman",
+                "berlari sembarangan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Gerakan memutar pergelangan tangan ke kanan dan ke kiri berguna agar pergelangan tangan menjadi ....",
+              "opts": [
+                "kaku",
+                "lentur",
+                "sakit"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Gerakan mendorong dinding dengan kedua telapak tangan tanpa berpindah tempat melatih kekuatan otot ....",
+              "opts": [
+                "leher",
+                "mata",
+                "lengan dan bahu"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Saat melakukan gerakan menekuk badan ke depan (membungkuk), posisi kedua lutut sebaiknya ....",
+              "opts": [
+                "lurus",
+                "disilangkan",
+                "diangkat satu"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Pakaian yang paling nyaman dipakai saat berolahraga di sekolah adalah ....",
+              "opts": [
+                "baju tidur",
+                "seragam olahraga dan sepatu",
+                "jas hujan"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Setelah selesai berolahraga dan bermain gerak nonlokomotor, sebaiknya kita melakukan ....",
+              "opts": [
+                "langsung makan es krim",
+                "berlari kencang lagi",
+                "pendinginan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Rutin melakukan gerakan olahraga di tempat membuat badan kita menjadi ....",
+              "opts": [
+                "sehat, bugar, dan lentur",
+                "lemas dan mudah sakit",
+                "mengantuk terus"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Gerak di tempat tanpa berpindah posisi disebut gerak ....",
+              "ans": "nonlokomotor"
+            },
+            {
+              "q": "Menolehkan kepala ke kanan dan ke kiri melatih kelenturan otot ....",
+              "ans": "leher"
+            },
+            {
+              "q": "Gerakan memutar kedua lengan seperti baling-baling melatih sendi ....",
+              "ans": "bahu / lengan"
+            },
+            {
+              "q": "Meliukkan badan ke kanan dan ke kiri menirukan gerakan ... tertiup angin.",
+              "ans": "pohon"
+            },
+            {
+              "q": "Gerakan menundukkan badan hingga tangan menyentuh kaki disebut ....",
+              "ans": "membungkuk"
+            },
+            {
+              "q": "Menekuk lutut secara berulang di tempat melatih kekuatan otot ....",
+              "ans": "kaki"
+            },
+            {
+              "q": "Berdiri dengan satu kaki seperti burung bangau melatih ....",
+              "ans": "keseimbangan"
+            },
+            {
+              "q": "Sebelum memulai olahraga, kita wajib melakukan ....",
+              "ans": "pemanasan"
+            },
+            {
+              "q": "Gerakan pemanasan dilakukan agar tubuh terhindar dari ....",
+              "ans": "cedera / kram"
+            },
+            {
+              "q": "Setelah selesai berolahraga, kita melakukan gerakan ....",
+              "ans": "pendinginan"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Jelaskan apa yang dimaksud dengan gerak nonlokomotor!",
+              "ans": "Gerak nonlokomotor adalah gerakan tubuh yang dilakukan di tempat tanpa berpindah posisi atau tempat.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 4 contoh gerakan nonlokomotor yang bisa kamu lakukan di tempat!",
+              "ans": "Mengayun lengan, memutar pinggang, membungkuk, menekuk lutut, menolehkan kepala, dan meliukkan badan.",
+              "draw": false
+            },
+            {
+              "q": "Bagaimana cara melakukan gerakan menirukan pohon tertiup angin?",
+              "ans": "Berdiri tegak di tempat, angkat kedua tangan ke atas, lalu liukkan badan ke kanan dan ke kiri secara perlahan.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 2 contoh permainan sederhana yang menggunakan gerak nonlokomotor!",
+              "ans": "Permainan Pohon Tertiup Angin, Kepala-Pundak-Lutut-Kaki, menirukan burung bangau, dan tarik-menarik di tempat.",
+              "draw": false
+            },
+            {
+              "q": "Mengapa kita harus melakukan pemanasan sebelum berolahraga?",
+              "ans": "Untuk melemaskan otot dan sendi, menyiapkan tubuh, serta mencegah terjadinya cedera saat berolahraga.",
+              "draw": false
+            }
+          ]
+        },
+        {
+          "id": "mtk",
+          "name": "Matematika",
+          "subtitle": "1. Membilang Benda • 2. Membandingkan & Mengurutkan • 3. Lebih Banyak/Sedikit/Sama • 4. Penjumlahan s.d. 10 • 5. Kalimat Matematika",
+          "icon": "🔢",
+          "grad": "linear-gradient(135deg, #A18CD1 0%, #7C3AED 100%)",
+          "color": "#7C3AED",
+          "bg": "#F5F3FF",
+          "border": "#DDD6FE",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "Banyak jari pada satu tangan manusia adalah ....",
+              "opts": [
+                "5",
+                "6",
+                "4"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Banyak jari pada kedua tangan manusia seluruhnya adalah ....",
+              "opts": [
+                "8",
+                "10",
+                "9"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Di atas meja ada apel: 🍎 🍎 🍎 🍎 🍎 🍎 🍎. Banyak apel seluruhnya adalah ....",
+              "opts": [
+                "6",
+                "8",
+                "7"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Perhatikan gambar bintang berikut: ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐. Banyak bintang adalah ....",
+              "opts": [
+                "8",
+                "7",
+                "9"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Lambang bilangan dari 'sembilan' adalah ....",
+              "opts": [
+                "6",
+                "9",
+                "8"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Nama bilangan dari lambang angka 6 adalah ....",
+              "opts": [
+                "lima",
+                "tujuh",
+                "enam"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Urutan bilangan dari yang paling sedikit (terkecil) untuk 5, 2, 7, 4 adalah ....",
+              "opts": [
+                "2, 4, 5, 7",
+                "7, 5, 4, 2",
+                "2, 5, 4, 7"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Urutan bilangan dari yang paling banyak (terbesar) untuk 3, 9, 6, 8 adalah ....",
+              "opts": [
+                "3, 6, 8, 9",
+                "9, 8, 6, 3",
+                "9, 6, 8, 3"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Bilangan yang tepat untuk mengisi urutan 4, 5, ..., 7, 8 adalah ....",
+              "opts": [
+                "3",
+                "9",
+                "6"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Ani memiliki 8 pensil. Budi memiliki 5 pensil. Pensil Ani ... dari pensil Budi.",
+              "opts": [
+                "lebih banyak",
+                "lebih sedikit",
+                "sama dengan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Di keranjang ada 3 jeruk dan 7 mangga. Jumlah jeruk ... dari jumlah mangga.",
+              "opts": [
+                "lebih banyak",
+                "lebih sedikit",
+                "sama dengan"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Siti mempunyai 6 buku. Dayu juga mempunyai 6 buku. Banyak buku Siti ... banyak buku Dayu.",
+              "opts": [
+                "lebih banyak",
+                "lebih sedikit",
+                "sama dengan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Kata perbandingan yang tepat untuk melengkapi '9 ... dari 4' adalah ....",
+              "opts": [
+                "lebih banyak",
+                "lebih sedikit",
+                "sama dengan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Kata perbandingan yang tepat untuk melengkapi '2 ... dari 6' adalah ....",
+              "opts": [
+                "lebih banyak",
+                "lebih sedikit",
+                "sama dengan"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Di antara bilangan 4, 9, 6, dan 2, bilangan yang paling banyak adalah ....",
+              "opts": [
+                "6",
+                "4",
+                "9"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Di antara bilangan 8, 3, 5, dan 10, bilangan yang paling sedikit adalah ....",
+              "opts": [
+                "3",
+                "5",
+                "8"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Tanda operasi hitung untuk penjumlahan adalah ....",
+              "opts": [
+                "-",
+                "+",
+                "="
+              ],
+              "ans": 1
+            },
+            {
+              "q": "3 bola merah ditambah 2 bola biru: ⚽⚽⚽ + ⚽⚽ = ....",
+              "opts": [
+                "4",
+                "6",
+                "5"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "4 bunga mawar ditambah 3 bunga melati: 🌸🌸🌸🌸 + 🌸🌸🌸 = ....",
+              "opts": [
+                "7",
+                "6",
+                "8"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Hasil penjumlahan dari 5 + 3 adalah ....",
+              "opts": [
+                "7",
+                "8",
+                "9"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Hasil penjumlahan dari 6 + 4 adalah ....",
+              "opts": [
+                "8",
+                "9",
+                "10"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Hasil penjumlahan dari 7 + 2 adalah ....",
+              "opts": [
+                "9",
+                "8",
+                "10"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Umar punya 4 kelereng. Ayah memberinya 5 kelereng lagi. Jumlah kelereng Umar sekarang adalah ....",
+              "opts": [
+                "8",
+                "9",
+                "10"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Di ranting pohon ada 2 burung. Datang lagi 6 burung. Kalimat matematika yang tepat adalah ....",
+              "opts": [
+                "6 - 2 = 4",
+                "2 + 4 = 6",
+                "2 + 6 = 8"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Ibu membeli 5 donat cokelat dan 5 donat keju. Kalimat matematika yang benar adalah ....",
+              "opts": [
+                "5 + 5 = 10",
+                "5 + 4 = 9",
+                "5 - 5 = 0"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Banyak kue berikut: 🧁 🧁 🧁 🧁 🧁 🧁 adalah ... kue.",
+              "ans": "6 / enam"
+            },
+            {
+              "q": "Lambang bilangan dari 'sepuluh' adalah ....",
+              "ans": "10"
+            },
+            {
+              "q": "Bilangan yang terletak tepat sebelum angka 8 adalah ....",
+              "ans": "7"
+            },
+            {
+              "q": "Bilangan 7 ... dari bilangan 4. (lebih banyak / lebih sedikit / sama dengan)",
+              "ans": "lebih banyak"
+            },
+            {
+              "q": "Bilangan 3 ... dari bilangan 9. (lebih banyak / lebih sedikit / sama dengan)",
+              "ans": "lebih sedikit"
+            },
+            {
+              "q": "Bilangan 5 ... bilangan 5. (lebih banyak / lebih sedikit / sama dengan)",
+              "ans": "sama dengan"
+            },
+            {
+              "q": "Hasil penjumlahan dari 4 + 4 adalah ....",
+              "ans": "8"
+            },
+            {
+              "q": "Hasil penjumlahan dari 6 + 3 adalah ....",
+              "ans": "9"
+            },
+            {
+              "q": "Hasil penjumlahan dari 8 + 2 adalah ....",
+              "ans": "10"
+            },
+            {
+              "q": "Jika 3 + ... = 7, maka bilangan yang tepat untuk mengisi titik-titik adalah ....",
+              "ans": "4"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Urutkan bilangan berikut dari yang paling sedikit ke paling banyak: 9, 3, 6, 1, 8, 4!",
+              "ans": "1, 3, 4, 6, 8, 9",
+              "draw": false
+            },
+            {
+              "q": "Urutkan bilangan berikut dari yang paling banyak ke paling sedikit: 2, 7, 5, 10, 4!",
+              "ans": "10, 7, 5, 4, 2",
+              "draw": false
+            },
+            {
+              "q": "Lengkapilah dengan kata 'lebih banyak', 'lebih sedikit', atau 'sama dengan': a. 8 ... dari 5   b. 3 ... dari 7   c. 6 ... 6",
+              "ans": "a. lebih banyak, b. lebih sedikit, c. sama dengan",
+              "draw": false
+            },
+            {
+              "q": "Lani memetik 4 buah stroberi dan 5 buah jeruk. Berapa banyak buah Lani seluruhnya? Tuliskan kalimat matematikanya!",
+              "ans": "4 + 5 = 9 buah.",
+              "draw": false
+            },
+            {
+              "q": "Di dalam kotak pensil ada 3 pensil warna merah dan 7 pensil warna biru. Buatlah kalimat matematika penjumlahannya dan hitung hasilnya!",
+              "ans": "3 + 7 = 10 pensil warna.",
+              "draw": false
+            }
+          ]
+        },
+        {
+          "id": "seni",
+          "name": "Pendidikan Seni",
+          "subtitle": "Ukuran Titik • Alat Membuat & Mewarnai Titik • Hewan & Buah Bertitik • Menebalkan Titik & Mewarnai",
+          "icon": "🎨",
+          "grad": "linear-gradient(135deg, #FF9A44 0%, #FC6076 100%)",
+          "color": "#EA580C",
+          "bg": "#FFF7ED",
+          "border": "#FED7AA",
+          "canvasLabel": "Gambarlah buah stroberi atau kumbang kepik, beri titik-titik (besar/sedang/kecil), lalu warnai!",
+          "mcq": [
+            {
+              "q": "Unsur seni rupa yang paling kecil dan menjadi dasar membuat gambar adalah ....",
+              "opts": [
+                "titik",
+                "kertas",
+                "bingkai"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Ukuran titik dalam seni rupa dapat dibedakan menjadi tiga, yaitu ....",
+              "opts": [
+                "panjang, lebar, tinggi",
+                "besar, sedang, dan kecil",
+                "lurus, miring, tegak"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jika kita menekan ujung pensil yang runcing dengan pelan ke kertas, akan terbentuk titik berukuran ....",
+              "opts": [
+                "besar",
+                "sedang",
+                "kecil"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Titik berukuran besar dapat dibuat dengan cara mengecap menggunakan ....",
+              "opts": [
+                "ujung ibu jari atau pangkal penghapus",
+                "ujung jarum",
+                "ujung pensil sangat runcing"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Titik yang ukurannya tidak terlalu besar dan tidak terlalu kecil disebut titik ....",
+              "opts": [
+                "raksasa",
+                "sedang",
+                "tipis"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Alat tulis sederhana yang sering digunakan untuk membuat titik hitam di buku gambar adalah ....",
+              "opts": [
+                "gunting",
+                "penggaris",
+                "pensil atau pulpen"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Selain pensil, alat yang dapat digunakan untuk membuat titik-titik berwarna adalah ....",
+              "opts": [
+                "spidol warna, krayon, dan cat air",
+                "penghapus karet",
+                "rautan pensil"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Alat bantu kecil berujung kapas yang biasa dicelupkan ke cat air untuk membuat titik warna adalah ....",
+              "opts": [
+                "sendok",
+                "cotton bud (korek kuping)",
+                "sapu lidi"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jika kita ingin membuat titik-titik berwarna cerah dengan cepat dan tegas, kita dapat menggunakan ....",
+              "opts": [
+                "lem kertas",
+                "selotip",
+                "spidol warna"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Buah berwarna merah yang memiliki banyak titik-titik kecil di permukaan kulitnya adalah ....",
+              "opts": [
+                "stroberi",
+                "pisang",
+                "kelapa"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Buah yang apabila dibelah dagingnya berwarna putih atau merah dengan banyak titik biji hitam adalah ....",
+              "opts": [
+                "mangga",
+                "buah naga",
+                "alpukat"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Buah berkulit cokelat berbulu dengan daging hijau dan titik-titik biji hitam di tengahnya adalah ....",
+              "opts": [
+                "jeruk",
+                "salak",
+                "kiwi"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Hewan serangga kecil berwarna merah dengan titik-titik hitam di punggungnya adalah ....",
+              "opts": [
+                "kumbang kepik (ladybug)",
+                "semut hitam",
+                "belalang hijau"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Hewan buas pemakan daging yang bulunya berwarna kuning kecokelatan dengan corak titik-titik hitam adalah ....",
+              "opts": [
+                "gajah",
+                "macan tutul (cheetah)",
+                "badak"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Hewan berkaki empat yang sering dijadikan peliharaan dengan bulu putih bertotol hitam adalah anjing ....",
+              "opts": [
+                "bulldog",
+                "pudel",
+                "dalmatian"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Hewan laut berbentuk pipih lebar yang punggungnya sering memiliki corak titik-titik adalah ....",
+              "opts": [
+                "ikan pari totol",
+                "cacing tanah",
+                "katak pohon"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Kegiatan menghubungkan titik-titik yang tersusun rapi menggunakan pensil disebut ....",
+              "opts": [
+                "menggunting",
+                "menebalkan titik-titik",
+                "melipat kertas"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Saat menebalkan huruf titik-titik membentuk nama benda di sekitar, kita harus mengikuti garis titik dengan ....",
+              "opts": [
+                "terburu-buru dan miring",
+                "asal mencoret",
+                "pelan dan rapi"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Jika kita menebalkan titik-titik berbentuk bundar yang tersusun melingkar, akan terbentuk gambar benda seperti ....",
+              "opts": [
+                "bola atau jam dinding",
+                "penggaris panjang",
+                "tangga kayu"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Menghias gambar buah stroberi dengan cara memberi banyak titik kecil menggunakan spidol membuat gambar tampak lebih ....",
+              "opts": [
+                "kotor dan rusak",
+                "indah dan mirip aslinya",
+                "kosong"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Saat mewarnai gambar buah atau hewan menggunakan krayon, sebaiknya goresan warna kita ....",
+              "opts": [
+                "keluar dari garis tepi",
+                "disisakan banyak bagian putih acak",
+                "rapi di dalam garis gambar"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Warna yang paling sesuai untuk mewarnai buah stroberi yang sudah matang adalah ....",
+              "opts": [
+                "merah dengan daun hijau",
+                "hitam seluruhnya",
+                "biru tua"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Warna yang cocok untuk titik-titik pada punggung kumbang kepik adalah warna ....",
+              "opts": [
+                "putih",
+                "hitam",
+                "hijau muda"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Kumpulan titik-titik yang disusun rapat dan berdekatan dapat membentuk sebuah ....",
+              "opts": [
+                "suara",
+                "bau harum",
+                "garis atau gambar"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Setelah selesai menggunakan krayon, spidol, dan cat air, sikap kita sebaiknya ....",
+              "opts": [
+                "merapikan dan menutupnya kembali",
+                "membiarkannya terbuka agar kering",
+                "membuangnya ke lantai"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Tiga macam ukuran titik adalah besar, sedang, dan ....",
+              "ans": "kecil"
+            },
+            {
+              "q": "Alat tulis yang biasa digunakan untuk menebalkan titik-titik adalah ....",
+              "ans": "pensil / spidol"
+            },
+            {
+              "q": "Alat untuk membuat titik-titik agar berwarna adalah krayon, pensil warna, atau ....",
+              "ans": "spidol warna / cat air"
+            },
+            {
+              "q": "Buah berwarna merah yang kulitnya penuh titik kecil adalah ....",
+              "ans": "stroberi"
+            },
+            {
+              "q": "Buah yang di dalamnya banyak titik biji hitam kecil adalah buah ....",
+              "ans": "naga / kiwi / semangka"
+            },
+            {
+              "q": "Serangga kecil merah bertitik hitam di punggungnya disebut kumbang ....",
+              "ans": "kepik"
+            },
+            {
+              "q": "Hewan berkaki empat yang bulunya memiliki corak titik-titik (totol) adalah macan ....",
+              "ans": "tutul"
+            },
+            {
+              "q": "Saat menebalkan titik-titik gambar, tangan kita harus bergerak dengan ....",
+              "ans": "pelan / rapi / hati-hati"
+            },
+            {
+              "q": "Agar gambar terlihat hidup dan menarik, setelah ditebalkan sebaiknya kita ....",
+              "ans": "warnai"
+            },
+            {
+              "q": "Saat mewarnai gambar, kita berusaha agar warna tidak keluar dari ....",
+              "ans": "garis"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Sebutkan 3 macam ukuran titik yang sudah kamu pelajari!",
+              "ans": "Titik besar, titik sedang, dan titik kecil.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 3 alat yang dapat digunakan untuk membuat titik-titik berwarna!",
+              "ans": "Spidol warna, krayon, pensil warna, dan cat air (dengan kuas atau cotton bud).",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 2 contoh buah dan 2 contoh hewan yang memiliki pola titik-titik!",
+              "ans": "Buah: stroberi, buah naga, kiwi. Hewan: kumbang kepik, macan tutul, anjing dalmatian, ikan pari totol.",
+              "draw": false
+            },
+            {
+              "q": "Bagaimana cara menebalkan titik-titik dan mewarnai gambar agar hasilnya rapi?",
+              "ans": "Tebalkan titik-titik pelan mengikuti arah garisnya, lalu warnai searah dan tidak keluar dari garis gambar.",
+              "draw": false
+            },
+            {
+              "q": "Gambarlah sebuah buah (misalnya stroberi/buah naga) atau hewan (kumbang kepik), berilah hiasan titik-titik, lalu warnailah di kanvas bawah ini!",
+              "ans": "Penilaian praktik menggambar, memberi titik-titik, dan mewarnai dengan rapi.",
+              "draw": true
+            }
+          ]
+        },
+        {
+          "id": "pai",
+          "name": "PAI",
+          "subtitle": "BAB I: Aku Cinta Al-Qur'an (Hijaiyah, Harakat, Al-Fatihah) • BAB II: Rukun Iman & Ciptaan Allah",
+          "icon": "🕌",
+          "grad": "linear-gradient(135deg, #2ECC71 0%, #059669 100%)",
+          "color": "#059669",
+          "bg": "#ECFDF5",
+          "border": "#A7F3D0",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "Al-Qur'an adalah kitab suci umat Islam yang ditulis menggunakan huruf ....",
+              "opts": [
+                "hijaiyah",
+                "latin",
+                "angka"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Urutan tiga huruf hijaiyah pertama yang benar adalah ....",
+              "opts": [
+                "Alif, Jim, Ha",
+                "Alif, Ba, Ta",
+                "Ba, Ta, Alif"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Membaca dan menulis huruf hijaiyah dimulai dari arah ....",
+              "opts": [
+                "kiri ke kanan",
+                "bawah ke atas",
+                "kanan ke kiri"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Huruf hijaiyah yang terletak setelah huruf Ta adalah ....",
+              "opts": [
+                "Tsa",
+                "Jim",
+                "Dal"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Tanda baca pada huruf hijaiyah agar dapat dibaca dengan benar disebut ....",
+              "opts": [
+                "kalimat",
+                "harakat",
+                "ayat"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Harakat yang berupa garis miring kecil di atas huruf dan berbunyi 'a' disebut ....",
+              "opts": [
+                "kasrah",
+                "dhammah",
+                "fathah"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Harakat yang terletak di bawah huruf hijaiyah dan berbunyi 'i' disebut ....",
+              "opts": [
+                "kasrah",
+                "fathah",
+                "dhammah"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Harakat yang berbentuk seperti huruf wawu kecil di atas huruf dan berbunyi 'u' disebut ....",
+              "opts": [
+                "fathah",
+                "dhammah",
+                "kasrah"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jika huruf 'Ba' (ب) diberi harakat kasrah, maka bunyi bacaannya adalah ....",
+              "opts": [
+                "ba",
+                "bu",
+                "bi"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Jika huruf 'Ta' (ت) diberi harakat dhammah, maka bunyi bacaannya adalah ....",
+              "opts": [
+                "tu",
+                "ta",
+                "ti"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Surat pertama yang menjadi pembuka dalam Al-Qur'an adalah surat ....",
+              "opts": [
+                "Al-Ikhlas",
+                "Al-Fatihah",
+                "An-Nas"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Arti dari nama surat Al-Fatihah adalah ....",
+              "opts": [
+                "penutup",
+                "manusia",
+                "pembukaan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Jumlah ayat dalam surat Al-Fatihah ada ... ayat.",
+              "opts": [
+                "7",
+                "5",
+                "6"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Bunyi ayat pertama surat Al-Fatihah adalah ....",
+              "opts": [
+                "Alhamdulillahi rabbil 'alamin",
+                "Bismillahirrahmanirrahim",
+                "Ar-Rahmanir-Rahim"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Bunyi ayat keempat surat Al-Fatihah adalah ....",
+              "opts": [
+                "Iyyaka na'budu wa iyyaka nasta'in",
+                "Ar-Rahmanir-Rahim",
+                "Maliki yaumiddin"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Rukun iman yang wajib diyakini oleh setiap muslim berjumlah ....",
+              "opts": [
+                "6",
+                "5",
+                "4"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Rukun iman yang pertama adalah iman kepada ....",
+              "opts": [
+                "Malaikat Allah",
+                "Allah SWT",
+                "Kitab-kitab Allah"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Rukun iman yang ketiga adalah iman kepada ....",
+              "opts": [
+                "Rasul-rasul Allah",
+                "Hari Akhir",
+                "Kitab-kitab Allah"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Rukun iman yang keenam adalah iman kepada ....",
+              "opts": [
+                "Qada dan Qadar",
+                "Malaikat Allah",
+                "Allah SWT"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Alam semesta beserta seluruh isinya seperti matahari, bulan, dan gunung adalah ciptaan ....",
+              "opts": [
+                "manusia",
+                "Allah SWT",
+                "malaikat"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Berikut ini yang merupakan contoh ciptaan Allah SWT adalah ....",
+              "opts": [
+                "meja, kursi, dan papan tulis",
+                "sepeda, mobil, dan pesawat",
+                "manusia, hewan, dan tumbuhan"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Berikut ini yang merupakan benda buatan manusia adalah ....",
+              "opts": [
+                "buku, rumah, dan baju",
+                "lautan, hujan, dan bintang",
+                "kucing, pohon, dan ikan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Perilaku yang mencerminkan keimanan kepada Allah SWT dalam kehidupan sehari-hari adalah ....",
+              "opts": [
+                "malas belajar dan suka marah",
+                "rajin salat dan berdoa setiap hari",
+                "membuang sampah sembarangan"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Sebagai bentuk syukur atas alam ciptaan Allah SWT, terhadap tanaman di sekitar rumah kita sebaiknya ....",
+              "opts": [
+                "mencabut dan merusaknya",
+                "membiarkannya layu",
+                "menyiram dan merawatnya"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Anak yang beriman kepada Allah SWT selalu berkata ... kepada orang tua dan guru.",
+              "opts": [
+                "jujur dan sopan",
+                "bohong dan kasar",
+                "keras sambil berteriak"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Huruf hijaiyah yang pertama adalah ....",
+              "ans": "Alif"
+            },
+            {
+              "q": "Harakat fathah terletak di ... huruf hijaiyah.",
+              "ans": "atas"
+            },
+            {
+              "q": "Harakat kasrah menghasilkan bunyi vokal ....",
+              "ans": "i"
+            },
+            {
+              "q": "Harakat dhammah menghasilkan bunyi vokal ....",
+              "ans": "u"
+            },
+            {
+              "q": "Surat Al-Fatihah wajib dibaca ketika kita melaksanakan ibadah ....",
+              "ans": "salat"
+            },
+            {
+              "q": "Rukun iman berjumlah ... perkara.",
+              "ans": "6 / enam"
+            },
+            {
+              "q": "Rukun iman yang kedua adalah iman kepada ....",
+              "ans": "Malaikat Allah"
+            },
+            {
+              "q": "Matahari, bulan, dan hewan adalah contoh ciptaan ....",
+              "ans": "Allah SWT"
+            },
+            {
+              "q": "Meja, kursi, dan rumah adalah contoh benda buatan ....",
+              "ans": "manusia"
+            },
+            {
+              "q": "Terhadap hewan peliharaan ciptaan Allah, kita harus memberi makan dan menyayanginya, tidak boleh ....",
+              "ans": "menyakiti / menyiksa"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Sebutkan 3 tanda baca (harakat) dasar pada huruf hijaiyah beserta letak dan bunyinya!",
+              "ans": "Fathah (di atas, bunyi a), kasrah (di bawah, bunyi i), dan dhammah (di atas, bunyi u).",
+              "draw": false
+            },
+            {
+              "q": "Tuliskan bunyi 3 ayat pertama dari surat Al-Fatihah dengan huruf latin!",
+              "ans": "1. Bismillahirrahmanirrahim, 2. Alhamdulillahi rabbil 'alamin, 3. Ar-Rahmanir-Rahim.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 6 rukun iman secara berurutan!",
+              "ans": "1. Iman kepada Allah, 2. Malaikat, 3. Kitab-kitab Allah, 4. Rasul-rasul Allah, 5. Hari Akhir, 6. Qada dan Qadar.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan masing-masing 3 contoh ciptaan Allah SWT dan 3 contoh benda buatan manusia!",
+              "ans": "Ciptaan Allah: manusia, hewan, tumbuhan, matahari, gunung. Buatan manusia: meja, kursi, rumah, buku, sepeda.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 3 contoh perilaku sehari-hari yang mencerminkan keimanan kepada Allah SWT!",
+              "ans": "Rajin salat lima waktu, berdoa sebelum dan sesudah kegiatan, berkata jujur, menghormati orang tua, dan merawat ciptaan Allah.",
+              "draw": false
+            }
+          ]
+        },
+        {
+          "id": "bing",
+          "name": "Bahasa Inggris",
+          "subtitle": "BAB I: Introduction (Perkenalan, Umur, Hobi) • BAB II: Color (Warna & Mendeskripsikan Benda)",
+          "icon": "🔤",
+          "grad": "linear-gradient(135deg, #38BDF8 0%, #0284C7 100%)",
+          "color": "#0284C7",
+          "bg": "#F0F9FF",
+          "border": "#BAE6FD",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "'My name is Fatimah.' Arti kalimat tersebut dalam bahasa Indonesia adalah ....",
+              "opts": [
+                "Nama saya Fatimah.",
+                "Umur saya tujuh tahun.",
+                "Hobi saya membaca."
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Jika ada teman bertanya 'What is your name?', jawaban yang benar adalah ....",
+              "opts": [
+                "My hobby is swimming.",
+                "My name is Rayyan.",
+                "I am seven years old."
+              ],
+              "ans": 1
+            },
+            {
+              "q": "'I am seven years old.' Arti kalimat tersebut dalam bahasa Indonesia adalah ....",
+              "opts": [
+                "Nama saya tujuh.",
+                "Saya suka membaca.",
+                "Umurku 7 tahun."
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Bahasa Inggris dari 'Umurku 6 tahun' adalah ....",
+              "opts": [
+                "I am six years old.",
+                "I am seven years old.",
+                "I am eight years old."
+              ],
+              "ans": 0
+            },
+            {
+              "q": "'My hobby is reading.' Arti kata 'reading' adalah ....",
+              "opts": [
+                "berlari",
+                "membaca",
+                "bernyanyi"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Arti kalimat 'My hobby is drawing' adalah ....",
+              "opts": [
+                "Hobi saya berenang",
+                "Hobi saya memasak",
+                "Hobi saya menggambar"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Kosakata bahasa Inggris untuk 'kegemaran / hobi' adalah ....",
+              "opts": [
+                "hobby",
+                "name",
+                "color"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Jika kamu ingin menyapa teman sebelum berkenalan dalam bahasa Inggris, kamu mengucapkan ....",
+              "opts": [
+                "Good bye!",
+                "Hello, friends!",
+                "Thank you!"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Arti ungkapan 'Nice to meet you' setelah berkenalan adalah ....",
+              "opts": [
+                "Sampai jumpa",
+                "Maafkan saya",
+                "Senang bertemu denganmu"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "'My name is Budi. I am seven years old.' Berapa umur Budi?",
+              "opts": [
+                "7 tahun",
+                "6 tahun",
+                "8 tahun"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Bahasa Inggris dari kata 'warna' adalah ....",
+              "opts": [
+                "hobby",
+                "color",
+                "name"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'merah' adalah ....",
+              "opts": [
+                "blue",
+                "yellow",
+                "red"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'biru' adalah ....",
+              "opts": [
+                "blue",
+                "green",
+                "black"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'kuning' adalah ....",
+              "opts": [
+                "white",
+                "yellow",
+                "orange"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'hijau' adalah ....",
+              "opts": [
+                "purple",
+                "brown",
+                "green"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'putih' adalah ....",
+              "opts": [
+                "white",
+                "black",
+                "grey"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'hitam' adalah ....",
+              "opts": [
+                "pink",
+                "black",
+                "blue"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Arti warna 'purple' dalam bahasa Indonesia adalah ....",
+              "opts": [
+                "cokelat",
+                "abu-abu",
+                "ungu"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Arti warna 'brown' dalam bahasa Indonesia adalah ....",
+              "opts": [
+                "cokelat",
+                "merah muda",
+                "jingga"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Apel itu berwarna merah. The color of apple is ....",
+              "opts": [
+                "blue",
+                "red",
+                "black"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Pisang itu berwarna kuning. The color of banana is ....",
+              "opts": [
+                "green",
+                "purple",
+                "yellow"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Daun itu berwarna hijau. The color of leaf is ....",
+              "opts": [
+                "green",
+                "white",
+                "pink"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Langit cerah berwarna biru. The color of the sky is ....",
+              "opts": [
+                "brown",
+                "blue",
+                "red"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Susu itu berwarna putih. The color of milk is ....",
+              "opts": [
+                "black",
+                "yellow",
+                "white"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Rambut kita berwarna hitam. The color of hair is ....",
+              "opts": [
+                "black",
+                "green",
+                "blue"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "My ... is Aisyah. (Nama saya Aisyah)",
+              "ans": "name"
+            },
+            {
+              "q": "I am ... years old. (Umurku 7 tahun)",
+              "ans": "seven"
+            },
+            {
+              "q": "My ... is reading. (Hobiku membaca)",
+              "ans": "hobby"
+            },
+            {
+              "q": "Arti kata 'reading' dalam bahasa Indonesia adalah ....",
+              "ans": "membaca"
+            },
+            {
+              "q": "The color of apple is .... (merah)",
+              "ans": "red"
+            },
+            {
+              "q": "The color of banana is .... (kuning)",
+              "ans": "yellow"
+            },
+            {
+              "q": "The color of leaf is .... (hijau)",
+              "ans": "green"
+            },
+            {
+              "q": "The color of sky is .... (biru)",
+              "ans": "blue"
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'putih' adalah ....",
+              "ans": "white"
+            },
+            {
+              "q": "Bahasa Inggris dari warna 'merah muda' adalah ....",
+              "ans": "pink"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Tuliskan perkenalan dirimu dalam bahasa Inggris yang berisi nama, umur (7 tahun), dan hobi!",
+              "ans": "Contoh: Hello! My name is Dani. I am seven years old. My hobby is reading.",
+              "draw": false
+            },
+            {
+              "q": "Terjemahkan kalimat berikut ke dalam bahasa Indonesia: a. My name is Hana.   b. I am seven years old.   c. My hobby is reading.",
+              "ans": "a. Nama saya Hana. b. Umurku 7 tahun. c. Hobiku membaca.",
+              "draw": false
+            },
+            {
+              "q": "Tuliskan 5 nama warna dalam bahasa Inggris beserta artinya dalam bahasa Indonesia!",
+              "ans": "Contoh: Red (merah), Blue (biru), Yellow (kuning), Green (hijau), Black (hitam).",
+              "draw": false
+            },
+            {
+              "q": "Lengkapilah kalimat berikut dengan warna dalam bahasa Inggris: a. The color of apple is ...   b. The color of grass is ...",
+              "ans": "a. red   b. green",
+              "draw": false
+            },
+            {
+              "q": "Buatlah 2 kalimat sederhana dalam bahasa Inggris untuk menyebutkan warna benda di sekitarmu!",
+              "ans": "Contoh: The color of my bag is blue. / The color of the sun is yellow.",
+              "draw": false
+            }
+          ]
+        },
+        {
+          "id": "ppkn",
+          "name": "Pendidikan Pancasila",
+          "subtitle": "BAB I: Mengenal Diri Sendiri & Anggota Tubuh • BAB II: Aku dan Teman-Temanku, Hidup Rukun & Aturan Kebersihan",
+          "icon": "🇮🇩",
+          "grad": "linear-gradient(135deg, #FF6B6B 0%, #EE5253 100%)",
+          "color": "#E11D48",
+          "bg": "#FFF1F2",
+          "border": "#FECDD3",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "Setiap anak memiliki nama lengkap dan nama panggilan. Saat memanggil teman, kita harus memanggil dengan nama yang ....",
+              "opts": [
+                "sopan dan baik",
+                "mengejek",
+                "kasar"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Berikut ini yang termasuk identitas diri seseorang adalah ....",
+              "opts": [
+                "warna tas dan sepatu",
+                "nama lengkap, umur, dan alamat rumah",
+                "jumlah mainan di kamar"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Anggota tubuh yang digunakan untuk berjalan dan berlari adalah ....",
+              "opts": [
+                "tangan",
+                "telinga",
+                "kaki"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Anggota tubuh yang berguna untuk memegang buku dan menulis adalah ....",
+              "opts": [
+                "tangan",
+                "mata",
+                "hidung"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Anggota tubuh kita yang lengkap dan sehat adalah karunia dari ....",
+              "opts": [
+                "teman sekelas",
+                "Tuhan Yang Maha Esa (Allah SWT)",
+                "tetangga"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Cara mensyukuri tubuh yang sehat pemberian Tuhan adalah dengan ....",
+              "opts": [
+                "membiarkannya kotor",
+                "malas makan makanan bergizi",
+                "merawat dan menjaga kebersihannya"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Agar badan bersih, segar, dan tidak bau, kita mandi minimal ... kali sehari.",
+              "opts": [
+                "2",
+                "1",
+                "4"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Untuk menjaga kebersihan rambut agar tidak gatal, kita harus rajin keramas menggunakan ....",
+              "opts": [
+                "sabun cuci piring",
+                "sampo",
+                "pasta gigi"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Waktu yang tepat untuk menggosok gigi adalah setelah makan dan sebelum ....",
+              "opts": [
+                "bermain bola",
+                "menonton televisi",
+                "tidur malam"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Kuku tangan yang sudah panjang dan hitam sebaiknya segera ....",
+              "opts": [
+                "dipotong dengan rapi",
+                "dibiarkan semakin panjang",
+                "digigit-gigit"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Sebelum menyantap makanan, kita harus mencuci tangan menggunakan air mengalir dan ....",
+              "opts": [
+                "minyak",
+                "sabun",
+                "bedak"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Di kelas, kita memiliki banyak teman dengan nama dan ciri yang berbeda-beda. Terhadap semua teman kita harus saling ....",
+              "opts": [
+                "mengejek",
+                "bermusuhan",
+                "menghormati dan menyayangi"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Jika ada teman baru yang duduk sendirian saat istirahat, sikap baik yang kita lakukan adalah ....",
+              "opts": [
+                "mengajaknya berkenalan dan bermain bersama",
+                "membiarkannya saja",
+                "menertawakannya"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Apabila ada teman yang sedang bersedih karena pensilnya hilang, sikap kita sebaiknya ....",
+              "opts": [
+                "mengejeknya",
+                "menghibur dan membantunya mencari",
+                "memarahinya"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jika kita tidak sengaja menjatuhkan buku milik teman, kita harus segera ....",
+              "opts": [
+                "lari menjauh",
+                "menyalahkan orang lain",
+                "meminta maaf dengan tulus"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Jika ada teman yang meminta maaf kepada kita, sikap yang baik adalah ....",
+              "opts": [
+                "memaafkannya dengan ikhlas",
+                "tetap marah sepanjang hari",
+                "tidak mau berbicara lagi"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Hidup rukun bersama teman di sekolah membuat suasana belajar menjadi ....",
+              "opts": [
+                "ribut dan tidak nyaman",
+                "nyaman, damai, dan menyenangkan",
+                "sepi tanpa teman"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Contoh perilaku hidup rukun saat bermain bersama teman adalah ....",
+              "opts": [
+                "merebut mainan teman",
+                "ingin menang sendiri",
+                "bermain secara bergantian dan jujur"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Salah satu aturan saat bermain di halaman rumah atau sekolah adalah ....",
+              "opts": [
+                "merapikan mainan setelah selesai bermain",
+                "membuang bungkus jajanan di rumput",
+                "mendorong teman saat berlari"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Aturan bermain dibuat agar permainan berjalan dengan ....",
+              "opts": [
+                "kacau",
+                "tertib dan adil",
+                "curang"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Lingkungan tempat tinggal yang bersih dan asri akan membuat kita terhindar dari ....",
+              "opts": [
+                "udara segar",
+                "teman baru",
+                "penyakit"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Contoh aturan kebersihan di lingkungan tempat tinggal adalah ....",
+              "opts": [
+                "membuang sampah pada tempat sampah",
+                "membuang sampah ke sungai",
+                "mencoret-coret pagar tetangga"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Setelah bermain di luar rumah yang berdebu, sebelum masuk ke kamar kita sebaiknya ....",
+              "opts": [
+                "langsung naik ke tempat tidur",
+                "mencuci tangan dan kaki terlebih dahulu",
+                "memakai sepatu di atas kasur"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jika melihat bungkus permen terjatuh di lantai kelas, tindakan yang baik adalah ....",
+              "opts": [
+                "menendangnya ke kolong meja teman",
+                "membiarkannya berserakan",
+                "mengambil dan membuangnya ke tempat sampah"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Menjaga kebersihan diri dan lingkungan rumah adalah tanggung jawab ....",
+              "opts": [
+                "seluruh anggota keluarga",
+                "ibu seorang diri",
+                "petugas keamanan saja"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Nama panggilan teman harus diucapkan dengan cara yang baik dan ....",
+              "ans": "sopan"
+            },
+            {
+              "q": "Anggota tubuh yang berguna untuk melihat keindahan alam adalah ....",
+              "ans": "mata"
+            },
+            {
+              "q": "Tubuh yang sehat adalah pemberian Tuhan yang harus kita ....",
+              "ans": "syukuri / rawat"
+            },
+            {
+              "q": "Menggosok gigi dilakukan menggunakan sikat gigi dan ....",
+              "ans": "pasta gigi / odol"
+            },
+            {
+              "q": "Jika berbuat salah kepada teman, kita harus segera meminta ....",
+              "ans": "maaf"
+            },
+            {
+              "q": "Ketika teman sedang sedih, sikap kita sebaiknya ikut ....",
+              "ans": "menghibur / membantu"
+            },
+            {
+              "q": "Saat bermain bersama teman, kita tidak boleh bersikap ....",
+              "ans": "curang / egois / nakal"
+            },
+            {
+              "q": "Setelah selesai bermain, semua mainan harus ... kembali.",
+              "ans": "dirapikan"
+            },
+            {
+              "q": "Sampah di rumah dan di sekolah harus dibuang ke ....",
+              "ans": "tempat sampah"
+            },
+            {
+              "q": "Lingkungan yang bersih membuat tubuh kita tetap ....",
+              "ans": "sehat / nyaman"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Sebutkan 3 contoh identitas diri yang perlu kamu ketahui!",
+              "ans": "Nama lengkap, nama panggilan, umur, alamat rumah, dan nama orang tua.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 3 cara merawat dan menjaga kebersihan diri sehari-hari!",
+              "ans": "Mandi dua kali sehari, menggosok gigi secara teratur, mencuci tangan sebelum makan, keramas, dan memotong kuku.",
+              "draw": false
+            },
+            {
+              "q": "Bagaimana sikap yang baik jika kamu tidak sengaja merusak mainan temanmu?",
+              "ans": "Segera meminta maaf dengan tulus, berkata jujur, dan berusaha membantu memperbaiki atau menggantinya.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 3 contoh aturan saat bermain bersama teman agar tetap rukun!",
+              "ans": "Bermain secara bergantian, jujur/tidak curang, tidak mengejek teman, dan merapikan mainan setelah bermain.",
+              "draw": false
+            },
+            {
+              "q": "Mengapa kita harus menjaga kebersihan lingkungan tempat tinggal kita?",
+              "ans": "Agar lingkungan menjadi bersih, nyaman, indah, dan kita terhindar dari kuman serta penyakit.",
+              "draw": false
+            }
+          ]
+        },
+        {
+          "id": "batik",
+          "name": "Pendidikan Batik",
+          "subtitle": "Pengertian Batik Sederhana • Mengenal Benda Bermotif Batik • Motif Batik Kawung & Mewarnai",
+          "icon": "🧵",
+          "grad": "linear-gradient(135deg, #C084FC 0%, #9333EA 100%)",
+          "color": "#9333EA",
+          "bg": "#FAF5FF",
+          "border": "#E9D5FF",
+          "canvasLabel": "Gambarlah dan warnai motif batik kawung (4 bulatan lonjong membentuk bunga) di kanvas ini!",
+          "mcq": [
+            {
+              "q": "Secara sederhana, batik adalah kain yang dihias dengan gambar motif indah menggunakan cairan lilin yang disebut ....",
+              "opts": [
+                "malam",
+                "air garam",
+                "minyak kayu putih"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Batik merupakan karya seni dan warisan budaya asli bangsa ....",
+              "opts": [
+                "Malaysia",
+                "Indonesia",
+                "Jepang"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Kata 'batik' berasal dari bahasa Jawa 'amba' dan 'titik' yang artinya menggambar ....",
+              "opts": [
+                "angka-angka",
+                "huruf kapital",
+                "titik-titik"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Daerah di Indonesia yang sangat terkenal dengan kerajinan batiknya, termasuk tempat tinggal kita, adalah ....",
+              "opts": [
+                "Yogyakarta dan Bantul",
+                "Kutub Utara",
+                "Gurun Sahara"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Hari Batik Nasional diperingati oleh seluruh rakyat Indonesia setiap tanggal ....",
+              "opts": [
+                "17 Agustus",
+                "2 Oktober",
+                "10 November"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Sebagai anak Indonesia, perasaan kita saat memakai baju seragam batik sekolah adalah ....",
+              "opts": [
+                "malu",
+                "sedih",
+                "bangga dan senang"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Benda bermotif batik yang biasa kita pakai pada hari tertentu di sekolah adalah ....",
+              "opts": [
+                "baju seragam batik",
+                "sepatu olahraga",
+                "kaos kaki putih"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Benda bermotif batik yang dipasang di atas meja ruang tamu agar tampak rapi adalah ....",
+              "opts": [
+                "piring kaca",
+                "taplak meja batik",
+                "gelas plastik"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Benda bermotif batik yang digunakan sebagai pembungkus bantal di sofa adalah ....",
+              "opts": [
+                "ember mandi",
+                "selimut handuk",
+                "sarung bantal batik"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Benda bermotif batik yang dipakai di tangan untuk membawa buku atau bekal adalah ....",
+              "opts": [
+                "tas batik",
+                "penggaris kayu",
+                "botol minum"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Benda bermotif batik yang biasa dipakai kaum laki-laki di kepala sebagai penutup kepala tradisional Jawa adalah ....",
+              "opts": [
+                "helm motor",
+                "blangkon",
+                "topi renang"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Benda bermotif batik yang dapat dilipat dan digerakkan untuk menyejukkan udara saat panas adalah ....",
+              "opts": [
+                "sapu lantai",
+                "payung besi",
+                "kipas batik"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Benda bermotif batik yang biasa dipakai oleh ibu atau kakak perempuan sebagai bawahan saat acara resmi adalah ....",
+              "opts": [
+                "kain jarik / rok batik",
+                "celana renang",
+                "jaket hujan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Benda bermotif batik yang dipakai di leher sebagai penghangat atau hiasan busana adalah ....",
+              "opts": [
+                "ikat pinggang",
+                "syal / selendang batik",
+                "jam tangan"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jika di ruang kelas ada wadah pensil yang dilapisi kain bermotif batik, benda itu disebut ....",
+              "opts": [
+                "kotak sepatu",
+                "lemari buku",
+                "tempat pensil batik"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Pasangan benda bermotif batik dan kegunaannya yang tepat adalah ....",
+              "opts": [
+                "tas batik — membawa buku dan barang",
+                "taplak meja batik — dipakai di kepala",
+                "blangkon — alas meja makan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Pasangan benda bermotif batik dan kegunaannya yang tepat berikut ini adalah ....",
+              "opts": [
+                "kipas batik — alas tidur",
+                "baju batik — pakaian yang dikenakan di badan",
+                "sarung bantal — membawa air"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Motif batik klasik dari Yogyakarta yang bentuknya seperti empat bulatan lonjong mirip buah aren atau kolang-kaling adalah motif ....",
+              "opts": [
+                "mega mendung",
+                "parang rusak",
+                "kawung"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Bentuk dasar yang menyusun motif batik kawung menyerupai bulatan lonjong berjumlah ... yang saling bertemu di tengah.",
+              "opts": [
+                "empat",
+                "satu",
+                "sepuluh"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Buah yang bentuk irisan bijinya menjadi inspirasi motif batik kawung adalah buah ....",
+              "opts": [
+                "semangka",
+                "aren (kolang-kaling)",
+                "pisang"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Sebelum mewarnai pola motif batik kawung yang masih berupa garis putus-putus, langkah pertama yang kita lakukan adalah ....",
+              "opts": [
+                "melipat kertasnya",
+                "merobek bagian pinggirnya",
+                "menebali garis pola dengan rapi"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Alat tulis yang digunakan untuk menebali garis motif batik kawung di kertas adalah ....",
+              "opts": [
+                "pensil atau spidol hitam",
+                "penghapus",
+                "gunting"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Alat yang kita bawa dari rumah untuk mewarnai gambar motif batik kawung adalah ....",
+              "opts": [
+                "penggaris besi",
+                "krayon atau pensil warna",
+                "lem kertas"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Warna klasik yang sering digunakan pada motif batik kawung Yogyakarta adalah perpaduan ....",
+              "opts": [
+                "hijau neon dan pink",
+                "abu-abu semua",
+                "cokelat soga, hitam, dan putih/krem"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Agar hasil mewarnai motif batik kawung terlihat indah dan rapi, kita harus mewarnai dengan ....",
+              "opts": [
+                "sabar dan tidak keluar garis",
+                "tergesa-gesa",
+                "mencoret sembarangan"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Batik merupakan warisan budaya asli dari negara ....",
+              "ans": "Indonesia"
+            },
+            {
+              "q": "Cairan lilin khusus yang digunakan untuk menggambar motif batik disebut ....",
+              "ans": "malam"
+            },
+            {
+              "q": "Benda bermotif batik yang biasa kita kenakan ke sekolah adalah baju ....",
+              "ans": "batik / seragam batik"
+            },
+            {
+              "q": "Benda bermotif batik yang dipasang untuk menutupi permukaan meja adalah ....",
+              "ans": "taplak meja"
+            },
+            {
+              "q": "Penutup kepala tradisional Jawa yang bermotif batik disebut ....",
+              "ans": "blangkon"
+            },
+            {
+              "q": "Benda bermotif batik yang berguna untuk membawa buku disebut ....",
+              "ans": "tas batik"
+            },
+            {
+              "q": "Motif batik yang berbentuk empat bulatan lonjong seperti buah kolang-kaling disebut motif ....",
+              "ans": "kawung"
+            },
+            {
+              "q": "Bentuk bulatan lonjong pada satu bagian motif kawung berjumlah ....",
+              "ans": "4 / empat"
+            },
+            {
+              "q": "Sebelum diwarnai, pola motif kawung yang putus-putus harus kita ... terlebih dahulu.",
+              "ans": "tebali / tebalkan"
+            },
+            {
+              "q": "Warna khas batik tradisional Yogyakarta adalah warna putih, hitam, dan ....",
+              "ans": "cokelat"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Jelaskan secara sederhana apa yang dimaksud dengan batik!",
+              "ans": "Batik adalah kain yang digambar dengan motif khusus menggunakan cairan lilin (malam) lalu diberi warna sehingga menjadi indah.",
+              "draw": false
+            },
+            {
+              "q": "Sebutkan 3 contoh nama benda bermotif batik yang ada di rumah atau sekolahmu!",
+              "ans": "Baju batik, tas batik, taplak meja batik, sarung bantal batik, kipas batik, blangkon, tempat pensil batik.",
+              "draw": false
+            },
+            {
+              "q": "Jodohkan kegunaan benda bermotif batik berikut: a. Taplak meja batik   b. Tas batik   c. Kipas batik!",
+              "ans": "a. Untuk alas/penutup meja, b. Untuk membawa buku/barang, c. Untuk menyejukkan udara saat panas.",
+              "draw": false
+            },
+            {
+              "q": "Bagaimana bentuk motif batik kawung yang sudah kamu pelajari?",
+              "ans": "Berbentuk empat bulatan lonjong yang tersusun simetris seperti irisan buah aren (kolang-kaling) dan bertemu di tengah.",
+              "draw": false
+            },
+            {
+              "q": "Gambarlah pola motif batik kawung sederhana lalu warnailah dengan rapi di kanvas bawah ini!",
+              "ans": "Penilaian praktik menggambar dan mewarnai motif batik kawung dengan rapi.",
+              "draw": true
+            }
+          ]
+        },
+        {
+          "id": "bjawa",
+          "name": "Bahasa Jawa",
+          "subtitle": "BAB I: Dhiri Pribadi (Tetepungan, Uluk Salam, Sikap Marang Guru & Maca, Unggah-Ungguh & Basa Krama)",
+          "icon": "🏛️",
+          "grad": "linear-gradient(135deg, #FBBF24 0%, #D97706 100%)",
+          "color": "#B45309",
+          "bg": "#FFFBEB",
+          "border": "#FDE68A",
+          "canvasLabel": "",
+          "mcq": [
+            {
+              "q": "Wacan: 'Sugeng enjang kanca-kanca. Jenengku Arga. Omahku ing Bantul.' Sapa jenenge bocah ing wacan kasebut?",
+              "opts": [
+                "Arga",
+                "Budi",
+                "Siti"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Saka wacan ing dhuwur, ing ngendi omahe Arga?",
+              "opts": [
+                "Sleman",
+                "Bantul",
+                "Kulon Progo"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Tembung 'tetepungan marang kanca' ing basa Indonesia tegese ....",
+              "opts": [
+                "bermain bersama teman",
+                "belajar di rumah",
+                "berkenalan dengan teman"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Ungkapan salam ing basa Jawa diarani ....",
+              "opts": [
+                "uluk salam",
+                "dolanan",
+                "panganan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Yen ketemu Bu Guru ing wayah esuk, uluk salam sing bener yaiku ....",
+              "opts": [
+                "Sugeng dalu, Bu Guru",
+                "Sugeng enjang, Bu Guru",
+                "Sugeng sonten, Bu Guru"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Uluk salam ing basa Jawa yen wayah awan yaiku ....",
+              "opts": [
+                "Sugeng enjang",
+                "Sugeng dalu",
+                "Sugeng siyang"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Yen ketemu kanca utawa Pak Guru ing wayah sore, kita ngucapake ....",
+              "opts": [
+                "Sugeng sonten",
+                "Sugeng enjang",
+                "Sugeng dalu"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Uluk salam 'Sugeng dalu' diucapake ing wayah ....",
+              "opts": [
+                "esuk",
+                "wengi (malam)",
+                "awan"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "'Sugeng enjang' ing basa Indonesia tegese ....",
+              "opts": [
+                "Selamat malam",
+                "Selamat sore",
+                "Selamat pagi"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "'Sugeng sonten' ing basa Indonesia tegese ....",
+              "opts": [
+                "Selamat sore",
+                "Selamat siang",
+                "Selamat pagi"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Nalika Pak Guru utawa Bu Guru lagi ngendika ing ngarep kelas, sikap kita sing becik yaiku ....",
+              "opts": [
+                "ngomong dhewe karo kanca",
+                "ngrungokake lan nggatekake kanthi tenang",
+                "mlayu-mlayu ing kelas"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Yen arep takon marang Bu Guru nalika pelajaran, sikap sing sopan yaiku ....",
+              "opts": [
+                "langsung mbengok banter",
+                "munggah ing ndhuwur kursi",
+                "ngacungake tangan dhisik banjur matur alon"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Nalika lagi maca buku ing kelas, sikap awak sing bener yaiku ....",
+              "opts": [
+                "lungguh jejeg (duduk tegak)",
+                "mbungkuk banget nganti nempel meja",
+                "teturon ing jogan"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Nalika maca buku, becike ana ing panggonan sing ....",
+              "opts": [
+                "peteng (gelap)",
+                "padhang (terang)",
+                "remeng-remeng"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Jarak mripat lan buku nalika lagi maca supaya mripat tetep sehat yaiku ....",
+              "opts": [
+                "cedhak banget",
+                "nempel irung",
+                "ora kecedhaken (watara 30 cm)"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Tata krama nalika tetepungan (unggah-ungguh tetepungan) yaiku ngucapake salam kanthi rai sing ....",
+              "opts": [
+                "sumeh lan ramah (tersenyum)",
+                "mrengut lan nesu",
+                "ndingkluk ora gelem nyawang"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Nalika tetepungan karo kanca anyar, swara kita kudune ....",
+              "opts": [
+                "lirih banget nganti ora krungu",
+                "cetha lan sopan",
+                "mbengok-mbengok"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Nalika tetepungan karo wong sing luwih tuwa (kaya guru utawa simbah), kita nggunakake basa ....",
+              "opts": [
+                "kasar",
+                "ngoko kasar",
+                "basa Jawa krama"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Basa kramane tembung 'jenengku' (nama saya) yaiku ....",
+              "opts": [
+                "nama kula",
+                "omah kula",
+                "kanca kula"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "Basa kramane tembung 'omahku' (rumah saya) yaiku ....",
+              "opts": [
+                "kula",
+                "griya kula",
+                "sekolahan kula"
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Basa kramane tembung 'aku' (saya) yaiku ....",
+              "opts": [
+                "sampeyan",
+                "kowe",
+                "kula"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Ukara tetepungan nganggo basa krama sing bener yaiku ....",
+              "opts": [
+                "Sugeng enjang, nama kula Nisa.",
+                "Hei, jenengku Nisa!",
+                "Aku Nisa, kowe sapa?"
+              ],
+              "ans": 0
+            },
+            {
+              "q": "'Griya kula wonten ing Bantul.' Tegese ukara basa krama kasebut yaiku ....",
+              "opts": [
+                "Sekolah saya di Bantul.",
+                "Rumah saya berada di Bantul.",
+                "Teman saya dari Bantul."
+              ],
+              "ans": 1
+            },
+            {
+              "q": "Basa kramane tembung 'umurku pitu' (umur saya tujuh) yaiku ....",
+              "opts": [
+                "nama kula pitu",
+                "griya kula pitu",
+                "yuswa kula pitung taun"
+              ],
+              "ans": 2
+            },
+            {
+              "q": "Sawise rampung tetepungan ing ngarep kelas, kita ngucapake ....",
+              "opts": [
+                "matur nuwun",
+                "nyuwun pangan",
+                "ayo mulih"
+              ],
+              "ans": 0
+            }
+          ],
+          "isian": [
+            {
+              "q": "Perkenalan diri karo kanca ing basa Jawa diarani ....",
+              "ans": "tetepungan"
+            },
+            {
+              "q": "Yen ketemu guru ing wayah esuk, kita ngucapake sugeng ....",
+              "ans": "enjang"
+            },
+            {
+              "q": "Yen ketemu kanca ing wayah awan, kita ngucapake sugeng ....",
+              "ans": "siyang / siang"
+            },
+            {
+              "q": "Yen ketemu guru ing wayah sore, kita ngucapake sugeng ....",
+              "ans": "sonten"
+            },
+            {
+              "q": "Yen wayah wengi (malam), uluk salam ing basa Jawa yaiku sugeng ....",
+              "ans": "dalu"
+            },
+            {
+              "q": "Nalika Bu Guru lagi ngendika, kita kudu ... kanthi tenang.",
+              "ans": "ngrungokake / nggatekake"
+            },
+            {
+              "q": "Sikap awak nalika maca buku kudu lungguh ....",
+              "ans": "jejeg"
+            },
+            {
+              "q": "Basa kramane tembung 'aku' yaiku ....",
+              "ans": "kula"
+            },
+            {
+              "q": "Basa kramane tembung 'jenengku' yaiku ... kula.",
+              "ans": "nama"
+            },
+            {
+              "q": "Basa kramane tembung 'omahku' yaiku ... kula.",
+              "ans": "griya"
+            }
+          ],
+          "esai": [
+            {
+              "q": "Tulisen 4 uluk salam ing basa Jawa (wayah esuk, awan, sore, lan wengi)!",
+              "ans": "Esuk: Sugeng enjang, Awan: Sugeng siyang, Sore: Sugeng sonten, Wengi: Sugeng dalu.",
+              "draw": false
+            },
+            {
+              "q": "Kepriye sikapmu sing becik nalika Bu Guru lagi ngendika ing ngarep kelas?",
+              "ans": "Lungguh sing anteng, ngrungokake lan nggatekake kanthi tenang, ora gojekan utawa ngomong dhewe.",
+              "draw": false
+            },
+            {
+              "q": "Sebutna 2 sikap awak sing bener nalika lagi maca buku!",
+              "ans": "Lungguh kanthi jejeg (ora mbungkuk), maca ing panggonan sing padhang, lan njaga jarak mripat karo buku.",
+              "draw": false
+            },
+            {
+              "q": "Kepriye unggah-ungguh (tata krama) nalika tetepungan marang kanca utawa guru?",
+              "ans": "Ngucapake salam kanthi rai sumeh/ramah, swara cetha lan sopan, sarta nganggo basa krama marang wong sing luwih tuwa.",
+              "draw": false
+            },
+            {
+              "q": "Tulisen ukara tetepungan (perkenalan diri) cekak nganggo basa Jawa Krama (nyebutake salam, nama, lan griya)!",
+              "ans": "Tuladha: Sugeng enjang. Nama kula Rafi. Griya kula wonten ing Bantul. Matur nuwun.",
+              "draw": false
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "asas1",
