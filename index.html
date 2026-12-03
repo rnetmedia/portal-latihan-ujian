@@ -707,12 +707,12 @@
         </div>
         <div class="sb-box">
           <div class="sb-val" id="res-esai-stat">0/5</div>
-          <div class="sb-lbl">Esai (Ceklis Ortu/Guru)</div>
+          <div class="sb-lbl">Esai (Ceklis Ortu)</div>
         </div>
       </div>
 
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
-        <button class="btn btn-sheet" id="btn-send-sheet" onclick="sendToSpreadsheet()">📊 Kirim Nilai ke Spreadsheet Guru</button>
+        <button class="btn btn-sheet" id="btn-send-sheet" onclick="sendToSpreadsheet()">📊 Simpan Nilai</button>
         <button class="btn btn-whatsapp" onclick="shareWhatsApp()">💬 Kirim via WhatsApp</button>
         <button class="btn btn-outline" onclick="copySummary()">📋 Salin Ringkasan</button>
       </div>
@@ -724,7 +724,7 @@
         <h2>📝 Pembahasan & Penilaian Mandiri Esai</h2>
       </div>
       <p style="font-size:0.9rem;color:var(--muted);margin-bottom:14px;">
-        Nilai Pilihan Ganda dan Isian Pendek dihitung otomatis. Untuk Bagian C (Esai), orang tua atau guru dapat memberi tanda ceklis jika jawaban ananda sudah tepat agar masuk ke nilai akhir.
+        Nilai Pilihan Ganda dan Isian Pendek dihitung otomatis. Untuk Bagian C (Esai), orang tua dapat memberi tanda ceklis jika jawaban ananda sudah tepat agar masuk ke nilai akhir.
       </p>
       <div id="review-area"></div>
     </div>
@@ -1053,7 +1053,7 @@ function renderHome() {
     emptyBox.innerHTML = `
       <div class="empty-state-icon">📦✨</div>
       <h3>Soal ${gData.label} (${exam.shortName}) Belum Tersedia</h3>
-      <p>${exam.fullName || (exam.shortName + " " + gData.label)} masih dalam persiapan dan akan segera diunggah oleh guru. Sementara itu, yuk berlatih di soal yang sudah tersedia!</p>
+      <p>${exam.fullName || (exam.shortName + " " + gData.label)} masih dalam persiapan dan akan segera diunggah sistem. Sementara itu, yuk berlatih di soal yang sudah tersedia!</p>
       <button class="btn btn-primary" onclick="currentGradeId='kelas1';currentExamId='asas1';renderHome();">🏆 Buka Kelas 1 — ASAS 1</button>
     `;
     return;
@@ -1471,7 +1471,7 @@ function resetSheetBtnUI(msg) {
   hasSentSheetCurrent = false;
   const btn = document.getElementById("btn-send-sheet");
   const st = document.getElementById("sheet-status");
-  if (btn) { btn.disabled = false; btn.textContent = "📊 Kirim Nilai ke Spreadsheet Guru"; }
+  if (btn) { btn.disabled = false; btn.textContent = "📊 Simpan Nilai"; }
   if (st) st.textContent = msg || "";
 }
 
@@ -1547,7 +1547,7 @@ async function sendToSpreadsheet() {
   const st = document.getElementById("sheet-status");
   isSendingSheet = true;
   if (btn) { btn.disabled = true; btn.textContent = "⏳ Mengirim nilai..."; }
-  if (st) { st.style.color = "#0369A1"; st.textContent = "Sedang mengirim hasil ke Spreadsheet Guru..."; }
+  if (st) { st.style.color = "#0369A1"; st.textContent = "Sedang mengirim hasil..."; }
 
   try {
     await fetch(targetUrl, {
@@ -1559,7 +1559,7 @@ async function sendToSpreadsheet() {
     hasSentSheetCurrent = true;
     sfxSuccess();
     if (btn) { btn.disabled = false; btn.textContent = "✅ Terkirim! (Kirim Ulang jika perlu)"; }
-    if (st) { st.style.color = "#15803D"; st.textContent = "✓ Nilai berhasil dikirim ke Spreadsheet Guru!"; }
+    if (st) { st.style.color = "#15803D"; st.textContent = "✓ Nilai berhasil dikirim!"; }
     showToast("Nilai berhasil dikirim ke Spreadsheet!");
   } catch (err) {
     if (btn) { btn.disabled = false; btn.textContent = "📊 Coba Kirim Lagi ke Spreadsheet"; }
@@ -1636,7 +1636,7 @@ function renderResult() {
     `;
   });
 
-  html += `<h3 style="margin:18px 0 10px;color:#1E3A8A;">C. Penilaian Esai (Panduan Orang Tua / Guru)</h3>`;
+  html += `<h3 style="margin:18px 0 10px;color:#1E3A8A;">C. Penilaian Esai (Panduan Orang Tua)</h3>`;
   subj.esai.forEach((item, i) => {
     const uTxt = (p.esai[i] || "").trim();
     const checked = p.esaiCheck[i] ? "checked" : "";
@@ -1678,7 +1678,7 @@ function getSummaryText() {
     `Mapel: ${currentSubject.name}`,
     `Pilihan Ganda: ${sc.mcqRight}/${currentSubject.mcq.length}`,
     `Isian Pendek: ${sc.isianRight}/${currentSubject.isian.length}`,
-    `Esai (Ceklis Ortu/Guru): ${sc.esaiRight}/${currentSubject.esai.length}`,
+    `Esai (Ceklis Ortu): ${sc.esaiRight}/${currentSubject.esai.length}`,
     `*Total Nilai: ${sc.totalScore}*`
   ].join("\n");
 }
